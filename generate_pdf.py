@@ -74,8 +74,13 @@ class NumberedCanvas(canvas.Canvas):
 
 
 def build_pdf():
-    pdf_filename = r"c:\Users\felip\Downloads\Meus Ebooks\Millionaire Affiliate Traders\Millionaire_Affiliate_Traders_FP_Trader.pdf"
-    cover_image_path = r"c:\Users\felip\Downloads\Meus Ebooks\Millionaire Affiliate Traders\capa_ebook.png"
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    pdf_filename = os.path.join(base_dir, "Millionaire_Affiliate_Traders_FP_Trader.pdf")
+    cover_image_path = os.path.join(base_dir, "capa_ebook.jpg")
+    if not os.path.exists(cover_image_path):
+        cover_image_path = os.path.join(
+            os.path.dirname(base_dir), "media_library", "image", "capa_ebook.jpg"
+        )
 
     doc = SimpleDocTemplate(
         pdf_filename,
@@ -290,6 +295,22 @@ def build_pdf():
         body_style
     ))
 
+    # Box Pergunta R$ 20.000 — pergunta, sem garantia de rendimento
+    pergunta_data = [[
+        Paragraph("<b>É possível ganhar mais de R$ 20.000 por semana acompanhando traders, sem saber operar ou analisar gráficos?</b><br/><br/>Esta é uma <b>pergunta</b>, não uma promessa, não uma estimativa e não um resultado verificado. Não há garantia de rendimento. Resultados de investimento e comissões de afiliados são coisas diferentes e não devem ser misturadas: o que alguém pode ganhar como afiliado depende de indicações e das regras de cada programa; o que alguém pode ganhar (ou perder) operando depende do mercado, do risco e das decisões de cada um. Este material não apresenta depoimentos nem evidências de que R$ 20.000 por semana seja um resultado alcançável ou representativo.", callout_green_text)
+    ]]
+    pergunta_table = Table(pergunta_data, colWidths=[18 * cm])
+    pergunta_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), dica_bg),
+        ('BOX', (0,0), (-1,-1), 1, dica_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 12),
+        ('RIGHTPADDING', (0,0), (-1,-1), 12),
+        ('TOPPADDING', (0,0), (-1,-1), 7),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 7),
+    ]))
+    story.append(pergunta_table)
+    story.append(Spacer(1, 10))
+
     # Box Dica de Ouro
     dica_data = [[
         Paragraph("💡 <b>Princípio Fundamental:</b> Você não precisa começar sabendo tudo. O segredo é estudar, conhecer a fundo as regras de cada plataforma e desenvolver suas estratégias com consistência, ética e responsabilidade.", callout_green_text)
@@ -315,7 +336,8 @@ def build_pdf():
         [Paragraph("<b>Capítulo 04</b>", table_gold_style), Paragraph("Forex — Mercado Cambial (Fotmarkets, Exness)", table_cell_style)],
         [Paragraph("<b>Capítulo 05</b>", table_gold_style), Paragraph("Como Construir sua Rede de Afiliados (Instagram, TikTok, YT, Telegram)", table_cell_style)],
         [Paragraph("<b>Capítulo 06</b>", table_gold_style), Paragraph("Plano de Ação Prático para Iniciantes (Roteiro de 7 Dias)", table_cell_style)],
-        [Paragraph("<b>Canais</b>", table_green_style), Paragraph("Contatos Oficiais, Comunidade & Aviso Regulatório", table_cell_style)],
+        [Paragraph("<b>Royal Binary</b>", table_gold_style), Paragraph("Plataformas de Investimentos e Operação por Traders", table_cell_style)],
+        [Paragraph("<b>Canais</b>", table_green_style), Paragraph("Contatos Oficiais, Comunidade & Aviso de Transparência", table_cell_style)],
     ]
     sumario_table = Table(sumario_data, colWidths=[3.5 * cm, 14.5 * cm])
     sumario_table.setStyle(TableStyle([
@@ -624,7 +646,7 @@ def build_pdf():
 
     story.append(PageBreak())
 
-    # ==================== PÁGINA 7: CAPÍTULO 6, CONTATOS & AVISO ====================
+    # ==================== CAPÍTULO 6, ROYAL BINARY, CONTATOS & AVISO ====================
     story.append(Paragraph("CAPÍTULO 6 — PLANO DE AÇÃO PARA INICIANTES", title_style))
     story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
 
@@ -651,16 +673,132 @@ def build_pdf():
     story.append(cronograma_table)
     story.append(Spacer(1, 10))
 
+    story.append(PageBreak())
+
+    # ==================== CAPÍTULO ROYAL BINARY ====================
+    story.append(Paragraph("CAPÍTULO ROYAL BINARY — PLATAFORMAS DE INVESTIMENTOS E OPERAÇÃO POR TRADERS", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    story.append(Paragraph(
+        "<b>Categoria própria:</b> esta seção trata de uma plataforma de investimentos e operação por traders. "
+        "A <b>Royal Binary não é uma corretora</b> e não deve ser apresentada como tal. Ela é apresentada aqui em "
+        "categoria separada das corretoras dos capítulos anteriores.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Conheça a Royal Binary, uma plataforma de investimentos que apresenta um modelo de operação realizado por "
+        "traders profissionais, além de oferecer oportunidades de parceria por meio de seu programa de afiliados.",
+        body_style
+    ))
+
+    story.append(Paragraph("(A) Modelo de investimento", h2_style))
+    story.append(Paragraph(
+        "A Royal Binary apresenta um modelo de operação realizado por traders profissionais. Os detalhes operacionais — "
+        "regras, condições, retiradas, taxas e eventuais proteções — <b>devem ser confirmados nos canais oficiais da "
+        "plataforma</b> antes de qualquer decisão. Este material não descreve regras operacionais, não afirma proteção "
+        "de capital e não promete lucro garantido.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Antes de criar conta ou compartilhar dados, confirme domínio, termos, política de privacidade, suporte, "
+        "custos, instrumentos disponíveis, restrições locais e entidade legal diretamente em fontes oficiais.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "<b>O que é Copy Trading?</b> É uma modalidade em que operações de outro participante são replicadas, "
+        "automaticamente ou após configuração, na conta de quem acompanha. A cópia pode diferir por preço, horário, "
+        "tamanho, liquidez, latência, saldo ou configurações. Copiar não transfere a responsabilidade nem torna a "
+        "estratégia segura. Um histórico pode ser curto, seletivo, demonstrativo ou não representar a experiência "
+        "futura. Verifique como os dados são calculados, perdas máximas, alavancagem, taxas e conflitos de interesse. "
+        "Resultados passados não garantem resultados futuros.",
+        body_style
+    ))
+
+    story.append(Paragraph("(B) Programa de afiliados", h2_style))
+    story.append(Paragraph(
+        "A Royal Binary também oferece oportunidades de parceria por meio de seu programa de afiliados. Programas de "
+        "indicação podem usar diferentes regras de elegibilidade e remuneração. Uma comissão pode depender de contrato, "
+        "atividade elegível e outros critérios; não presuma percentual, recorrência, valor, prazo ou aprovação. "
+        "Indicar pessoas não garante comissões nem deve envolver pressão, omissão de risco ou alegações de lucro.",
+        body_style
+    ))
+
+    story.append(Paragraph("Links oficiais da Royal Binary:", h2_style))
+    royal_data = [
+        [
+            Paragraph("<b>Recurso</b>", table_header_style),
+            Paragraph("<b>Link Oficial (Clique para abrir)</b>", table_header_style)
+        ],
+        [
+            Paragraph("<b>Cadastro</b>", table_gold_style),
+            Paragraph('<link href="https://app.royalbinary.io/en/auth/sign-up?ref=chefe"><font color="#38bdf8"><u>app.royalbinary.io (Cadastro com link de indicação)</u></font></link>', link_style)
+        ],
+        [
+            Paragraph("<b>Site com informações</b>", table_gold_style),
+            Paragraph('<link href="https://royalbinary-lp.vercel.app/?r=aHR0cHM6Ly9hcHAucm95YWxiaW5hcnkuaW8vcHQtQlIvYXV0aC9zaWduLXVwP3JlZj1jaGVmZQ"><font color="#38bdf8"><u>royalbinary-lp.vercel.app (Página informativa)</u></font></link>', link_style)
+        ],
+        [
+            Paragraph("<b>Apresentação (Drive)</b>", table_gold_style),
+            Paragraph('<link href="https://drive.google.com/drive/folders/1U7nH709b5EvmAyaVhzHUGsGtEXm2gKo3?usp=sharing"><font color="#38bdf8"><u>drive.google.com (Apresentação da plataforma)</u></font></link>', link_style)
+        ],
+    ]
+    royal_table = Table(royal_data, colWidths=[4.5 * cm, 13.5 * cm])
+    royal_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,0), table_header_bg),
+        ('ROWBACKGROUNDS', (0,1), (-1,-1), [bg_surface, bg_elevated]),
+        ('GRID', (0,0), (-1,-1), 0.5, border_slate),
+        ('BOX', (0,0), (-1,-1), 1, border_slate),
+        ('TOPPADDING', (0,0), (-1,-1), 4.5),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 4.5),
+        ('LEFTPADDING', (0,0), (-1,-1), 6),
+    ]))
+    story.append(royal_table)
+    story.append(Spacer(1, 10))
+
+    story.append(Paragraph("Vídeos indicados:", h2_style))
+    story.append(Paragraph("• Como começar na Royal Binary: <link href='https://youtu.be/w8OpK9lh2wE'><font color='#38bdf8'><u>youtu.be/w8OpK9lh2wE</u></font></link>", bullet_style))
+    story.append(Paragraph("• \"Ganhar dinheiro no automático?\" — vídeo indicado: <link href='https://youtu.be/fYydBf3lunk'><font color='#38bdf8'><u>youtu.be/fYydBf3lunk</u></font></link>", bullet_style))
+    story.append(Paragraph("• Sistema de renda residual: <link href='https://youtu.be/tz6vzZj7pQA'><font color='#38bdf8'><u>youtu.be/tz6vzZj7pQA</u></font></link>", bullet_style))
+    story.append(Paragraph("• Playlist Royal Binary: <link href='https://www.youtube.com/playlist?list=PLPbHMc5960kCK0Jz17VnBq3ieKhwOxYJD'><font color='#38bdf8'><u>youtube.com/playlist — Royal Binary</u></font></link>", bullet_style))
+
+    story.append(Paragraph("Tutorial de cadastro — Royal Binary", h2_style))
+    story.append(Paragraph("<b>Etapa 1 — Confirme o endereço.</b> Abra o link de cadastro indicado acima e verifique cuidadosamente o domínio. Se houver redirecionamentos inesperados ou dúvidas, pare e procure o canal oficial.", bullet_style))
+    story.append(Paragraph("<b>Etapa 2 — Leia as condições.</b> Revise termos, política de privacidade, elegibilidade por país, riscos, custos e processo de verificação antes de enviar informações.", bullet_style))
+    story.append(Paragraph("<b>Etapa 3 — Proteja sua conta.</b> Use senha exclusiva e autenticação adicional se oferecida. Não forneça senha, código de verificação ou frase de recuperação a terceiros.", bullet_style))
+    story.append(Paragraph("<b>Etapa 4 — Confirme informações.</b> Forneça apenas dados verdadeiros pelos formulários oficiais. Não envie documentos por mensagens não verificadas.", bullet_style))
+    story.append(Paragraph("<b>Etapa 5 — Pare antes de depositar.</b> Cadastro não exige que você negocie. Só considere qualquer movimentação depois de entender produto, termos, riscos e meios de retirada.", bullet_style))
+
+    # Box Capturas pendentes (espaços para prints reais)
+    prints_data = [[
+        Paragraph("<b>Capturas pendentes:</b> não há prints oficiais de cadastro nos arquivos fornecidos. Inserir aqui screenshots reais fornecidos pela Royal Binary, após remover dados pessoais. Não use imagens de saldo, depósito, saque ou resultado como prova de ganhos.<br/><br/><b>[ESPAÇO PARA PRINT REAL 1 — tela de cadastro da Royal Binary]</b><br/><b>[ESPAÇO PARA PRINT REAL 2 — painel da plataforma após o login]</b><br/><b>[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável]</b>", callout_green_text)
+    ]]
+    prints_table = Table(prints_data, colWidths=[18 * cm])
+    prints_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), dica_bg),
+        ('BOX', (0,0), (-1,-1), 1, dica_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 12),
+        ('RIGHTPADDING', (0,0), (-1,-1), 12),
+        ('TOPPADDING', (0,0), (-1,-1), 7),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 7),
+    ]))
+    story.append(prints_table)
+
+    story.append(PageBreak())
+
     # CONTATOS OFICIAIS
     story.append(Paragraph("CONTATOS OFICIAIS & COMUNIDADE", h2_style))
     contatos_data = [
         [
-            Paragraph("💬 <b>WhatsApp Oficial:</b>", table_gold_style),
-            Paragraph('<link href="https://wa.me/5532984167034"><font color="#38bdf8"><u>+55 32 98416-7034 (Clique para conversar no WhatsApp)</u></font></link>', link_style)
+            Paragraph("✈️ <b>Telegram:</b>", table_cyan_style),
+            Paragraph('<link href="https://t.me/chefe_fp_vieira"><font color="#38bdf8"><u>@chefe_fp_vieira (Mensagem direta no Telegram)</u></font></link>', link_style)
         ],
         [
             Paragraph("✈️ <b>Telegram:</b>", table_cyan_style),
-            Paragraph('<link href="https://t.me/chefe_fp_vieira"><font color="#38bdf8"><u>@chefe_fp_vieira (Mensagem direta no Telegram)</u></font></link>', link_style)
+            Paragraph('<link href="https://t.me/SalaFreeIATrading"><font color="#38bdf8"><u>Sala Free IA Trading (Canal no Telegram)</u></font></link>', link_style)
+        ],
+        [
+            Paragraph("▶️ <b>YouTube:</b>", table_gold_style),
+            Paragraph('<link href="https://www.youtube.com/@chefe_fp_vieira"><font color="#38bdf8"><u>@chefe_fp_vieira (Canal no YouTube)</u></font></link>', link_style)
         ],
         [
             Paragraph("📸 <b>Instagram:</b>", table_green_style),
@@ -679,12 +817,19 @@ def build_pdf():
     story.append(contatos_table)
     story.append(Spacer(1, 10))
 
-    # AVISO IMPORTANTE FINAL
+    # AVISO DE TRANSPARÊNCIA (texto exato) + AVISO LEGAL FINAL
     aviso_final = (
+        "<b>AVISO DE TRANSPARÊNCIA:</b> O Millionaire Affiliate Traders é um projeto educativo sobre marketing de "
+        "afiliados, subafiliados e plataformas financeiras. Alguns links disponibilizados neste material são links de "
+        "parceria. O responsável pelo projeto poderá receber comissões quando usuários realizarem ações elegíveis por "
+        "meio desses links, conforme as regras de cada programa. A existência de uma parceria comercial não representa "
+        "recomendação de investimento.<br/><br/>"
         "<b>AVISO LEGAL:</b> Este material tem finalidade estritamente educativa e informativa. "
         "Não representa recomendação de investimento, aconselhamento financeiro ou garantia de rentabilidade. "
         "Os mercados de Opções Binárias, Forex e Criptomoedas envolvem risco real de perda do capital investido. "
-        "Os links contêm códigos de afiliado pelos quais o autor poderá receber comissões."
+        "Os links contêm códigos de afiliado pelos quais o autor poderá receber comissões. "
+        "A manchete de R$ 20.000 por semana é uma pergunta, não promessa, estimativa ou resultado verificado. "
+        "Resultados passados não garantem resultados futuros."
     )
     aviso_box_data = [[Paragraph(aviso_final, callout_text)]]
     aviso_box = Table(aviso_box_data, colWidths=[18 * cm])

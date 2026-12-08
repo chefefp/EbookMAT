@@ -808,6 +808,88 @@
         font-size: 2.1rem;
       }
     }
+
+    /* ROYAL BINARY — identidade própria (verde-esmeralda, preto, branco) */
+    .royal-section {
+      background: linear-gradient(135deg, rgba(4, 18, 11, 0.95) 0%, rgba(6, 26, 17, 0.85) 100%);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+      box-shadow: 0 0 40px rgba(16, 185, 129, 0.12);
+    }
+    .royal-section .chapter-header {
+      border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .royal-badge {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399;
+    }
+    .royal-subtitle {
+      color: #6ee7b7;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 0.5rem;
+    }
+    .royal-subhead {
+      color: #a7f3d0;
+      margin: 1.75rem 0 0.5rem 0;
+      font-size: 1.25rem;
+    }
+    .royal-callout {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-left: 4px solid #10b981;
+    }
+    .royal-callout h4 {
+      color: #34d399;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .royal-btn:hover {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: #10b981;
+      color: #6ee7b7;
+    }
+    .badge-royal {
+      background: rgba(16, 185, 129, 0.12);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    /* FAQ */
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-bottom: 10px;
+    }
+    .faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #fff;
+      font-size: 0.98rem;
+    }
+    .faq-item p {
+      margin: 0.75rem 0 0 0;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    /* Tutorial placeholders (prints reais, nunca falsos) */
+    .tutorial-placeholder {
+      margin-top: 10px;
+      border: 1px dashed rgba(255, 255, 255, 0.25);
+      border-radius: var(--radius-sm);
+      background: repeating-linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.02) 12px, rgba(255,255,255,0.05) 12px, rgba(255,255,255,0.05) 24px);
+      padding: 18px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .checklist-block {
+      margin-bottom: 2rem;
+    }
   </style>
 </head>
 <body>
@@ -828,6 +910,10 @@
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
         Baixar PDF
       </a>
+      <button class="btn-action" onclick="window.print()" title="Imprimir ou salvar em PDF">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6z"/></svg>
+        Imprimir / PDF
+      </button>
       <a href="#contatos" class="btn-action btn-action-primary">
         Falar com Felipe
       </a>
@@ -839,18 +925,27 @@
     <aside class="sidebar">
       <div class="sidebar-heading">
         <span>ÍNDICE DO GUIA</span>
-        <span style="font-size: 0.7rem; color: var(--accent-green);">6 CAPÍTULOS</span>
+        <span style="font-size: 0.7rem; color: var(--accent-green);">17 SEÇÕES</span>
       </div>
       <ul class="nav-list" id="nav-list">
-        <li class="nav-item"><a href="#boas-vindas" class="active"><span class="nav-num">00</span> Boas-Vindas</a></li>
-        <li class="nav-item"><a href="#capitulo-1"><span class="nav-num">01</span> Mercado de Afiliados</a></li>
-        <li class="nav-item"><a href="#capitulo-2"><span class="nav-num">02</span> Opções Binárias</a></li>
-        <li class="nav-item"><a href="#capitulo-3"><span class="nav-num">03</span> Criptomoedas</a></li>
-        <li class="nav-item"><a href="#capitulo-4"><span class="nav-num">04</span> Forex</a></li>
-        <li class="nav-item"><a href="#capitulo-5"><span class="nav-num">05</span> Construir sua Rede</a></li>
-        <li class="nav-item"><a href="#capitulo-6"><span class="nav-num">06</span> Plano de Ação (7 Dias)</a></li>
-        <li class="nav-item"><a href="#contatos"><span class="nav-num">07</span> Contatos Oficiais</a></li>
-        <li class="nav-item"><a href="#aviso"><span class="nav-num">08</span> Aviso Legal</a></li>
+        <li class="nav-item"><a href="#secao-01" class="active"><span class="nav-num">01</span> Apresentação</a></li>
+        <li class="nav-item"><a href="#secao-02"><span class="nav-num">02</span> Mercado de Afiliados</a></li>
+        <li class="nav-item"><a href="#secao-03"><span class="nav-num">03</span> CPA / RevShare / Híbridos</a></li>
+        <li class="nav-item"><a href="#secao-04"><span class="nav-num">04</span> Afiliado x Subafiliado</a></li>
+        <li class="nav-item"><a href="#secao-05"><span class="nav-num">05</span> Categorias</a></li>
+        <li class="nav-item"><a href="#secao-06"><span class="nav-num">06</span> Opções Binárias</a></li>
+        <li class="nav-item"><a href="#secao-07"><span class="nav-num">07</span> Criptomoedas</a></li>
+        <li class="nav-item"><a href="#secao-08"><span class="nav-num">08</span> Forex</a></li>
+        <li class="nav-item"><a href="#secao-09"><span class="nav-num">09</span> Investimentos por Traders</a></li>
+        <li class="nav-item"><a href="#secao-10"><span class="nav-num">10</span> Royal Binary</a></li>
+        <li class="nav-item"><a href="#secao-11"><span class="nav-num">11</span> Tutoriais e Plano de 7 Dias</a></li>
+        <li class="nav-item"><a href="#secao-12"><span class="nav-num">12</span> Estratégias de Divulgação</a></li>
+        <li class="nav-item"><a href="#secao-13"><span class="nav-num">13</span> Novos Afiliados</a></li>
+        <li class="nav-item"><a href="#secao-14"><span class="nav-num">14</span> Rede de Subafiliados</a></li>
+        <li class="nav-item"><a href="#secao-15"><span class="nav-num">15</span> Materiais Educativos</a></li>
+        <li class="nav-item"><a href="#secao-16"><span class="nav-num">16</span> FAQ</a></li>
+        <li class="nav-item"><a href="#secao-17"><span class="nav-num">17</span> Riscos e Transparência</a></li>
+        <li class="nav-item"><a href="#contatos"><span class="nav-num">✦</span> Contatos Oficiais</a></li>
       </ul>
 
       <div class="author-card-mini">
@@ -881,6 +976,12 @@
               O guia passo a passo para começar no mercado de afiliados e subafiliados de corretoras mundiais de Trading.
             </p>
 
+            <div class="callout callout-tip" style="margin-bottom: 1.75rem;">
+              <h4>❓ É possível ganhar mais de R$ 20.000 por semana acompanhando traders?</h4>
+              <p style="margin: 0; color: #e2e8f0;">
+                Essa é uma <strong>pergunta</strong> — não uma promessa. Não há garantia de rendimento, e comissões de afiliados e resultados de investimentos são coisas diferentes: não devem ser misturados. Este guia existe para você estudar o funcionamento do mercado antes de decidir qualquer coisa.
+              </p>
+            </div>
             <div class="hero-meta-badges">
               <span class="meta-tag">Trading</span>
               <span class="meta-tag">Afiliados & Subafiliados</span>
@@ -890,7 +991,7 @@
             </div>
 
             <div class="hero-actions">
-              <a href="#boas-vindas" class="btn-action btn-action-primary" style="padding: 10px 22px; font-size: 0.95rem;">
+              <a href="#secao-01" class="btn-action btn-action-primary" style="padding: 10px 22px; font-size: 0.95rem;">
                 Iniciar Leitura
               </a>
               <a href="Millionaire_Affiliate_Traders_FP_Trader.pdf" download="Millionaire_Affiliate_Traders_FP_Trader.pdf" class="btn-action" style="padding: 10px 18px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
@@ -901,16 +1002,16 @@
           </div>
 
           <div class="cover-card">
-            <img src="capa_ebook.png" alt="Capa Millionaire Affiliate Traders" id="book-cover-img" onerror="this.onerror=null; this.src='capa_ebook.jpg';">
+            <img src="capa_ebook.jpg" alt="Capa Millionaire Affiliate Traders" id="book-cover-img">
           </div>
         </div>
       </section>
 
       <!-- BOAS-VINDAS -->
-      <section class="ebook-chapter" id="boas-vindas">
+      <section class="ebook-chapter" id="secao-01">
         <div class="chapter-header">
-          <span class="chapter-badge">Introdução</span>
-          <h2 class="chapter-title">Boas-Vindas</h2>
+          <span class="chapter-badge">Seção 01</span>
+          <h2 class="chapter-title">Apresentação</h2>
         </div>
         <div class="prose">
           <p><strong>Seja bem-vindo ao Millionaire Affiliate Traders!</strong></p>
@@ -936,9 +1037,9 @@
       </section>
 
       <!-- CAPÍTULO 1 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-1">
+      <section class="ebook-chapter page-break-before" id="secao-02">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 01</span>
+          <span class="chapter-badge">Seção 02</span>
           <h2 class="chapter-title">Entenda o Mercado de Afiliados</h2>
         </div>
         <div class="prose">
@@ -1025,10 +1126,133 @@
         </div>
       </section>
 
-      <!-- CAPÍTULO 2 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-2">
+<!-- SEÇÃO 03 — CPA / REVSHARE / HÍBRIDOS -->
+      <section class="ebook-chapter page-break-before" id="secao-03">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 02</span>
+          <span class="chapter-badge">Seção 03</span>
+          <h2 class="chapter-title">CPA, RevShare e Modelos Híbridos</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Os programas de afiliados de corretoras e plataformas financeiras remuneram os parceiros de formas diferentes. Entender cada modelo é essencial antes de escolher onde atuar.
+          </p>
+          <div class="card-grid">
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">CPA</span>
+                <span class="info-card-badge badge-forex">Por Ação</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Custo por Aquisição: o afiliado recebe um valor fixo quando o usuário indicado cumpre uma ação elegível definida pelo programa — por exemplo, cadastro qualificado ou primeiro depósito, conforme as regras de cada programa.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">RevShare</span>
+                <span class="info-card-badge badge-crypto">Por Receita</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Revenue Share (participação na receita): o afiliado recebe um percentual da receita gerada pelos usuários indicados, enquanto eles permanecerem ativos e dentro das condições do programa. É um modelo de longo prazo.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Híbrido</span>
+                <span class="info-card-badge badge-binary">CPA + RevShare</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Combinação dos dois modelos: parte do pagamento é fixa por ação elegível e parte é percentual sobre a receita. As proporções e condições variam conforme o programa e precisam ser confirmadas nos termos oficiais.</p>
+            </div>
+          </div>
+          <div class="callout callout-tip">
+            <h4>💡 Como escolher o modelo</h4>
+            <p style="margin: 0; color: #e2e8f0;">
+              Não existe um modelo universalmente melhor. Avalie o perfil do seu público, o volume de indicações e as regras de cada programa. Leia sempre os termos oficiais antes de divulgar qualquer link.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 04 — AFILIADO X SUBAFILIADO -->
+      <section class="ebook-chapter page-break-before" id="secao-04">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 04</span>
+          <h2 class="chapter-title">Afiliado x Subafiliado: Qual a Diferença?</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Afiliado e subafiliado são papéis diferentes dentro da mesma estrutura. Entender essa diferença é o primeiro passo para construir uma rede.
+          </p>
+          <div class="card-grid">
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Afiliado</span>
+                <span class="info-card-badge badge-forex">Nível 1</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Indica diretamente usuários (traders) para a plataforma, usando seu link de indicação. Recebe comissões conforme o modelo do programa (CPA, RevShare ou híbrido).</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Subafiliado</span>
+                <span class="info-card-badge badge-crypto">Nível 2</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">É um afiliado indicado por outro afiliado. Ele divulga normalmente, e quem o indicou pode receber um percentual sobre as comissões geradas por ele — geralmente entre 5% e 10%, conforme as regras de cada programa.</p>
+            </div>
+          </div>
+          <p>
+            Nem todos os programas oferecem estrutura de subafiliados. A existência dessa possibilidade, os níveis de indicação e as comissões dependem das regras de cada empresa — confirme sempre nos canais oficiais.
+          </p>
+          <div class="callout callout-warning">
+            <h4>⚠️ Sem promessas</h4>
+            <p style="margin: 0; color: #fca5a5;">
+              Ter subafiliados não garante renda. Os resultados dependem da atividade real dos indicados, das regras vigentes do programa e da qualidade da divulgação.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 05 — CATEGORIAS -->
+      <section class="ebook-chapter page-break-before" id="secao-05">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 05</span>
+          <h2 class="chapter-title">Categorias de Plataformas</h2>
+        </div>
+        <div class="prose">
+          <p>
+            As plataformas apresentadas neste guia estão organizadas em categorias, para que você encontre rapidamente o tipo de programa que deseja conhecer.
+          </p>
+          <div class="card-grid">
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Opções Binárias</span>
+                <span class="info-card-badge badge-binary">Seção 06</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Avalon, IQ Option, Exnova, SabioTrade, Quadcode, Vyon Trade e o portal Affstore.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Criptomoedas</span>
+                <span class="info-card-badge badge-crypto">Seção 07</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Binance e Bybit — exchanges de criptoativos com programas de indicação.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Forex</span>
+                <span class="info-card-badge badge-forex">Seção 08</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Fotmarkets e Exness — corretoras de câmbio e CFDs.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">Investimentos e Operação por Traders</span>
+                <span class="info-card-badge badge-royal">Seções 09 e 10</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Categoria própria para plataformas cujo modelo de operação é realizado por traders profissionais — como a Royal Binary (Seção 10). Não são corretoras tradicionais.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAPÍTULO 2 -->
+      <section class="ebook-chapter page-break-before" id="secao-06">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 06</span>
           <h2 class="chapter-title">Opções Binárias</h2>
         </div>
         <div class="prose">
@@ -1076,30 +1300,86 @@
               </div>
             </div>
 
-            <!-- AFFSTORE (IQ OPTION, EXNOVA, ETC) -->
+            <!-- AFFSTORE PORTAL -->
             <div class="info-card">
               <div class="info-card-header">
-                <span class="info-card-title">AFFSTORE & HUBS</span>
-                <span class="info-card-badge badge-binary">Multi-Marcas</span>
+                <span class="info-card-title">AFFSTORE</span>
+                <span class="info-card-badge badge-binary">Portal de Afiliados</span>
               </div>
-              <p style="color: var(--text-muted); font-size: 0.9rem;">Portal centralizador das marcas IQ Option, Exnova, SabioTrade e Quadcode.</p>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Portal centralizador de afiliados das marcas IQ Option, Exnova, SabioTrade e Quadcode.</p>
               <div class="link-box">
                 <a href="https://affstore.com/?ref_id=384570&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
                   <span>Portal Geral de Afiliados</span>
                   <span class="btn-icon">↗</span>
                 </a>
+              </div>
+            </div>
+
+            <!-- IQ OPTION -->
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">IQ OPTION</span>
+                <span class="info-card-badge badge-binary">Binárias</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Plataforma de opções binárias. Finalidade: cadastro para trader. Programa de afiliados disponível pelo portal Affstore.</p>
+              <div class="link-box">
                 <a href="https://affiliate.iqoption.net/redir/?aff=384570&aff_model=revenue&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
                   <span>IQ Option — Cadastro Trader</span>
                   <span class="btn-icon">↗</span>
                 </a>
+                <a href="https://affstore.com/?ref_id=384570&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>Programa de Afiliados (Affstore)</span>
+                  <span class="btn-icon">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- EXNOVA -->
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">EXNOVA</span>
+                <span class="info-card-badge badge-binary">Binárias</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Plataforma de opções binárias. Finalidade: cadastro para trader. Programa de afiliados disponível pelo portal Affstore.</p>
+              <div class="link-box">
                 <a href="https://trade.exnova.com/pwa?aff=384570&aff_model=revenue&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
                   <span>Exnova — Cadastro Trader</span>
                   <span class="btn-icon">↗</span>
                 </a>
+                <a href="https://affstore.com/?ref_id=384570&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>Programa de Afiliados (Affstore)</span>
+                  <span class="btn-icon">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- SABIOTRADE -->
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">SABIOTRADE</span>
+                <span class="info-card-badge badge-binary">Mesa Proprietária</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Mesa proprietária (prop trading). Finalidade: cadastro para trader. Programa de afiliados disponível pelo portal Affstore.</p>
+              <div class="link-box">
                 <a href="https://sabiotrade.com/?aff=384570&aff_model=revenue&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
                   <span>SabioTrade — Mesa Proprietária</span>
                   <span class="btn-icon">↗</span>
                 </a>
+                <a href="https://affstore.com/?ref_id=384570&afftrack=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>Programa de Afiliados (Affstore)</span>
+                  <span class="btn-icon">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- QUADCODE -->
+            <div class="info-card">
+              <div class="info-card-header">
+                <span class="info-card-title">QUADCODE</span>
+                <span class="info-card-badge badge-binary">Tráfego de Afiliados</span>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.9rem;">Plataforma de tráfego de afiliados do grupo. Finalidade: acesso ao programa de afiliados.</p>
+              <div class="link-box">
                 <a href="https://quadcode.com/lp/affiliate_traffic?utm_source=384570&utm_medium=ebookMAT" target="_blank" rel="noopener noreferrer" class="link-btn">
                   <span>Quadcode — Tráfego de Afiliados</span>
                   <span class="btn-icon">↗</span>
@@ -1170,9 +1450,9 @@
       </section>
 
       <!-- CAPÍTULO 3 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-3">
+      <section class="ebook-chapter page-break-before" id="secao-07">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 03</span>
+          <span class="chapter-badge">Seção 07</span>
           <h2 class="chapter-title">Criptomoedas</h2>
         </div>
         <div class="prose">
@@ -1235,9 +1515,9 @@
       </section>
 
       <!-- CAPÍTULO 4 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-4">
+      <section class="ebook-chapter page-break-before" id="secao-08">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 04</span>
+          <span class="chapter-badge">Seção 08</span>
           <h2 class="chapter-title">Forex (Mercado Cambial)</h2>
         </div>
         <div class="prose">
@@ -1295,11 +1575,220 @@
         </div>
       </section>
 
-      <!-- CAPÍTULO 5 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-5">
+<!-- SEÇÃO 09 — INVESTIMENTOS COM OPERAÇÃO POR TRADERS -->
+      <section class="ebook-chapter page-break-before" id="secao-09">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 05</span>
-          <h2 class="chapter-title">Como Construir sua Rede de Afiliados</h2>
+          <span class="chapter-badge">Seção 09</span>
+          <h2 class="chapter-title">Investimentos com Operação por Traders</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Além das corretoras tradicionais, existe uma categoria própria de <strong>plataformas de investimentos e operação por traders</strong>: plataformas nas quais o modelo de operação é realizado por traders profissionais, e que também podem oferecer programas de parceria para afiliados.
+          </p>
+          <p>
+            Essa categoria é <strong>separada das corretoras</strong> apresentadas nas seções anteriores. As plataformas aqui não devem ser confundidas com corretoras de opções binárias, Forex ou exchanges de criptomoedas.
+          </p>
+          <div class="callout callout-warning">
+            <h4>⚠️ Confirme tudo nos canais oficiais</h4>
+            <p style="margin: 0; color: #fca5a5;">
+              Condições, regras, riscos, formas de participação, retiradas e taxas variam de plataforma para plataforma e podem mudar sem aviso. Este guia não descreve detalhes operacionais de nenhuma plataforma dessa categoria: confirme todas as informações diretamente nos canais oficiais antes de qualquer decisão.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 10 — ROYAL BINARY -->
+      <section class="ebook-chapter page-break-before royal-section" id="secao-10">
+        <div class="chapter-header royal-header">
+          <span class="chapter-badge royal-badge">Seção 10 • Categoria Própria</span>
+          <h2 class="chapter-title">Royal Binary</h2>
+          <p class="royal-subtitle">Plataforma de Investimentos e Operação por Traders</p>
+        </div>
+        <div class="prose">
+          <p>
+            Conheça a Royal Binary, uma plataforma de investimentos que apresenta um modelo de operação realizado por traders profissionais, além de oferecer oportunidades de parceria por meio de seu programa de afiliados.
+          </p>
+          <div class="callout royal-callout">
+            <h4>⚠️ Importante — leia antes de decidir</h4>
+            <p style="margin: 0; color: #d1fae5; font-size: 0.92rem;">
+              A Royal Binary <strong>não é apresentada aqui como corretora</strong>. Condições, regras, riscos, retiradas, taxas e qualquer detalhe operacional devem ser confirmados diretamente nos canais oficiais da plataforma. Este material não garante lucros, não promete proteção de capital e não descreve regras operacionais que não foram confirmadas oficialmente.
+            </p>
+          </div>
+
+          <h3 class="royal-subhead">(A) Modelo de investimento</h3>
+          <p>
+            A Royal Binary se apresenta como uma plataforma de investimentos cujo modelo de operação é realizado por traders profissionais. Para conhecer como funciona a participação, quais são os requisitos e quais riscos estão envolvidos, consulte o site oficial com informações e a apresentação disponibilizada no Drive (links abaixo).
+          </p>
+
+          <h3 class="royal-subhead">(B) Programa de afiliados</h3>
+          <p>
+            A plataforma também oferece oportunidades de parceria por meio de seu programa de afiliados. Qualquer remuneração por indicação depende das regras do programa, das condições contratuais e das atividades elegíveis — pagamentos não são garantidos. Confirme as condições atuais nos canais oficiais.
+          </p>
+
+          <div class="link-box">
+            <a href="https://app.royalbinary.io/en/auth/sign-up?ref=chefe" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Cadastro na Royal Binary</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://royalbinary-lp.vercel.app/?r=aHR0cHM6Ly9hcHAucm95YWxiaW5hcnkuaW8vcHQtQlIvYXV0aC9zaWduLXVwP3JlZj1jaGVmZQ" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Site com informações sobre a Royal Binary</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1U7nH709b5EvmAyaVhzHUGsGtEXm2gKo3?usp=sharing" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Apresentação oficial (Google Drive)</span>
+              <span class="btn-icon">↗</span>
+            </a>
+          </div>
+
+          <h3 class="royal-subhead">Vídeos da Royal Binary</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Materiais em vídeo informados pelo responsável do projeto. O conteúdo externo pode mudar; confirme as informações nos canais oficiais.</p>
+          <div class="link-box">
+            <a href="https://youtu.be/w8OpK9lh2wE" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Vídeo — Como começar na Royal Binary</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://youtu.be/fYydBf3lunk" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Vídeo — Ganhar dinheiro no automático?</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://youtu.be/tz6vzZj7pQA" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Vídeo — Sistema de renda residual</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLPbHMc5960kCK0Jz17VnBq3ieKhwOxYJD" target="_blank" rel="noopener noreferrer" class="link-btn royal-btn">
+              <span>Playlist completa Royal Binary no YouTube</span>
+              <span class="btn-icon">▶</span>
+            </a>
+          </div>
+          <p style="font-size: 0.8rem; color: var(--text-dim); margin-top: 1rem;">Link de indicação: o responsável pelo projeto pode receber remuneração se as condições do programa forem cumpridas. Isso não altera os riscos envolvidos.</p>
+        </div>
+      </section>
+
+<!-- SEÇÃO 11 — TUTORIAIS PASSO A PASSO -->
+      <section class="ebook-chapter page-break-before" id="secao-11">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 11</span>
+          <h2 class="chapter-title">Tutoriais Passo a Passo</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Os tutoriais abaixo orientam o cadastro e os primeiros passos em cada plataforma. As capturas de tela reais ainda serão adicionadas — <strong>nenhuma imagem foi simulada ou inventada</strong>. Os espaços abaixo aguardam prints reais das telas oficiais.
+          </p>
+
+          <div class="step-list">
+            <div class="step-item">
+              <span class="step-badge">1</span>
+              <div class="step-body">
+                <strong>Cadastro na Avalon (afiliado e trader):</strong>
+                <p>Use o link de parceiros para o programa de afiliados ou o link de trader para operar. Confira o endereço, leia os termos e use informações verdadeiras.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — tela de cadastro da Avalon (aguardando captura oficial).</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">2</span>
+              <div class="step-body">
+                <strong>Cadastro via Affstore — IQ Option e Exnova:</strong>
+                <p>Acesse o portal Affstore ou os links diretos de cada marca. O processo de cadastro e verificação segue as regras de cada plataforma.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — telas de cadastro IQ Option / Exnova (aguardando captura oficial).</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">3</span>
+              <div class="step-body">
+                <strong>Vyon Trade — processo especial:</strong>
+                <p>Crie primeiro a conta na corretora e, com o mesmo login, acesse o painel de parceiros para obter seu link. O passo a passo completo está na Seção 06.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — painel de parceiros Vyon Trade (aguardando captura oficial).</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">4</span>
+              <div class="step-body">
+                <strong>Binance e Bybit:</strong>
+                <p>Crie a conta pelo link de indicação, ative a autenticação de dois fatores (2FA) e confira a rede correta antes de qualquer depósito.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — telas de cadastro Binance / Bybit (aguardando captura oficial).</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">5</span>
+              <div class="step-body">
+                <strong>Fotmarkets e Exness (Forex):</strong>
+                <p>Cadastre-se pelo link oficial, complete a verificação de identidade e conheça as condições de conta, spread e alavancagem antes de operar.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — telas de cadastro Fotmarkets / Exness (aguardando captura oficial).</div>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">6</span>
+              <div class="step-body">
+                <strong>Royal Binary:</strong>
+                <p>Conheça primeiro o site com informações e a apresentação no Drive (Seção 10). O cadastro é feito pelo link oficial; confirme regras, condições e riscos nos canais oficiais.</p>
+                <div class="tutorial-placeholder">Espaço reservado para print real — telas da Royal Binary (aguardando captura oficial).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!-- CAPÍTULO 6 -->
+      <div class="checklist-block" style="margin-top: 2.5rem;">
+        <h3 style="color: #fff; font-size: 1.35rem; margin-bottom: 0.5rem;">Plano de Ação para Iniciantes (7 Dias) — Checklist Interativo</h3>
+        <div class="prose">
+          <p>
+            Para colocar a teoria em prática sem sobrecarga mental, siga esta rotina estruturada durante sua primeira semana:
+          </p>
+
+          <div class="checklist" id="plan-checklist">
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d1">
+              <span class="check-day">DIA 01</span>
+              <span class="check-text">Estude o funcionamento dos programas de afiliados e modelos de comissão (CPA vs RevShare).</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d2">
+              <span class="check-day">DIA 02</span>
+              <span class="check-text">Escolha os 2 ou 3 programas que deseja conhecer a fundo e leia os termos de uso.</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d3">
+              <span class="check-day">DIA 03</span>
+              <span class="check-text">Conclua seus cadastros com dados reais e envie documentos de verificação de identidade.</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d4">
+              <span class="check-day">DIA 04</span>
+              <span class="check-text">Organize seus links de indicação, crie tags de rastreamento e salve em uma planilha.</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d5">
+              <span class="check-day">DIA 05</span>
+              <span class="check-text">Produza seu primeiro conteúdo educativo (um carrossel ou vídeo explicando conceitos básicos).</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d6">
+              <span class="check-day">DIA 06</span>
+              <span class="check-text">Publique a apresentação do seu projeto e ofereça este ebook gratuito como isca digital.</span>
+            </div>
+            <div class="check-item" onclick="toggleCheck(this)">
+              <input type="checkbox" id="d7">
+              <span class="check-day">DIA 07</span>
+              <span class="check-text">Analise as dúvidas recebidas no direct/comentários e planeje a pauta da próxima semana.</span>
+            </div>
+          </div>
+
+          <div class="callout callout-tip">
+            <h4>📌 Nota Importante sobre o Cronograma</h4>
+            <p style="margin: 0; color: #cbd5e1; font-size: 0.92rem;">
+              Esse plano é uma sugestão para manter foco e organização mental, não uma promessa mágica de aprovação ou conversões instantâneas em sete dias. Seja perseverante.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      
+<!-- CAPÍTULO 5 -->
+      <section class="ebook-chapter page-break-before" id="secao-12">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 12</span>
+          <h2 class="chapter-title">Estratégias de Divulgação</h2>
         </div>
         <div class="prose">
           <p>
@@ -1396,61 +1885,168 @@
         </div>
       </section>
 
-      <!-- CAPÍTULO 6 -->
-      <section class="ebook-chapter page-break-before" id="capitulo-6">
+      
+<!-- SEÇÃO 13 — COMO CONSEGUIR NOVOS AFILIADOS -->
+      <section class="ebook-chapter page-break-before" id="secao-13">
         <div class="chapter-header">
-          <span class="chapter-badge">Capítulo 06</span>
-          <h2 class="chapter-title">Plano de Ação para Iniciantes (7 Dias)</h2>
+          <span class="chapter-badge">Seção 13</span>
+          <h2 class="chapter-title">Como Conseguir Novos Afiliados</h2>
         </div>
         <div class="prose">
           <p>
-            Para colocar a teoria em prática sem sobrecarga mental, siga esta rotina estruturada durante sua primeira semana:
+            Conseguir novos afiliados é diferente de conseguir novos traders: aqui você convida pessoas para também divulgarem os programas, formando sua rede de subafiliados.
           </p>
-
-          <div class="checklist" id="plan-checklist">
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d1">
-              <span class="check-day">DIA 01</span>
-              <span class="check-text">Estude o funcionamento dos programas de afiliados e modelos de comissão (CPA vs RevShare).</span>
+          <div class="step-list">
+            <div class="step-item">
+              <span class="step-badge">1</span>
+              <div class="step-body">
+                <strong>Mostre o caminho, não promessas:</strong>
+                <p>Compartilhe este guia gratuito como material de entrada. Ensine o funcionamento dos modelos de comissão (Seção 03) em vez de prometer ganhos.</p>
+              </div>
             </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d2">
-              <span class="check-day">DIA 02</span>
-              <span class="check-text">Escolha os 2 ou 3 programas que deseja conhecer a fundo e leia os termos de uso.</span>
+            <div class="step-item">
+              <span class="step-badge">2</span>
+              <div class="step-body">
+                <strong>Produza conteúdo educativo:</strong>
+                <p>Vídeos e posts explicando como funcionam os programas atraem pessoas interessadas em aprender — o público certo para se tornar afiliado.</p>
+              </div>
             </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d3">
-              <span class="check-day">DIA 03</span>
-              <span class="check-text">Conclua seus cadastros com dados reais e envie documentos de verificação de identidade.</span>
+            <div class="step-item">
+              <span class="step-badge">3</span>
+              <div class="step-body">
+                <strong>Ofereça acompanhamento:</strong>
+                <p>Responda dúvidas sobre cadastros, termos e divulgação. Quem se sente acompanhado tende a permanecer ativo no programa.</p>
+              </div>
             </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d4">
-              <span class="check-day">DIA 04</span>
-              <span class="check-text">Organize seus links de indicação, crie tags de rastreamento e salve em uma planilha.</span>
-            </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d5">
-              <span class="check-day">DIA 05</span>
-              <span class="check-text">Produza seu primeiro conteúdo educativo (um carrossel ou vídeo explicando conceitos básicos).</span>
-            </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d6">
-              <span class="check-day">DIA 06</span>
-              <span class="check-text">Publique a apresentação do seu projeto e ofereça este ebook gratuito como isca digital.</span>
-            </div>
-            <div class="check-item" onclick="toggleCheck(this)">
-              <input type="checkbox" id="d7">
-              <span class="check-day">DIA 07</span>
-              <span class="check-text">Analise as dúvidas recebidas no direct/comentários e planeje a pauta da próxima semana.</span>
+            <div class="step-item">
+              <span class="step-badge">4</span>
+              <div class="step-body">
+                <strong>Seja transparente sobre as regras:</strong>
+                <p>Explique que a remuneração depende das regras de cada programa e da atividade real dos indicados. Transparência constrói confiança de longo prazo.</p>
+              </div>
             </div>
           </div>
+        </div>
+      </section>
 
+      <!-- SEÇÃO 14 — REDE DE SUBAFILIADOS -->
+      <section class="ebook-chapter page-break-before" id="secao-14">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 14</span>
+          <h2 class="chapter-title">Rede de Subafiliados</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Uma rede de subafiliados é construída quando os afiliados que você indicou passam, por sua vez, a indicar outras pessoas para os programas. É a estrutura que permite escala no marketing de afiliados.
+          </p>
+          <ul style="margin: 0 0 1.25rem 1.5rem; color: #cbd5e1;">
+            <li><strong>Você indica afiliados</strong> — eles se cadastram nos programas com o seu link de parceiro.</li>
+            <li><strong>Eles indicam traders</strong> — e geram comissões próprias conforme o modelo do programa.</li>
+            <li><strong>Você acompanha a rede</strong> — e pode receber um percentual sobre as comissões geradas pelos seus subafiliados, geralmente entre 5% e 10%, conforme as regras de cada programa.</li>
+          </ul>
           <div class="callout callout-tip">
-            <h4>📌 Nota Importante sobre o Cronograma</h4>
-            <p style="margin: 0; color: #cbd5e1; font-size: 0.92rem;">
-              Esse plano é uma sugestão para manter foco e organização mental, não uma promessa mágica de aprovação ou conversões instantâneas em sete dias. Seja perseverante.
+            <h4>💡 O que sustenta uma rede</h4>
+            <p style="margin: 0; color: #e2e8f0;">
+              Educação contínua, materiais gratuitos como este guia e suporte real aos parceiros. Redes construídas sobre promessas irreais tendem a desmoronar — e podem gerar bloqueios nos programas.
             </p>
           </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 15 — MATERIAIS EDUCATIVOS -->
+      <section class="ebook-chapter page-break-before" id="secao-15">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 15</span>
+          <h2 class="chapter-title">Materiais Educativos</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Reúna aqui os materiais de estudo do projeto. Use-os como base para aprender e para compartilhar com sua rede.
+          </p>
+          <div class="link-box">
+            <a href="Millionaire_Affiliate_Traders_FP_Trader.pdf" download="Millionaire_Affiliate_Traders_FP_Trader.pdf" class="link-btn">
+              <span>Baixar o ebook completo em PDF</span>
+              <span class="btn-icon">↓</span>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1U7nH709b5EvmAyaVhzHUGsGtEXm2gKo3?usp=sharing" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Apresentação oficial — Google Drive</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLPbHMc5960kCK0Jz17VnBq3ieKhwOxYJD" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Playlist de vídeos no YouTube</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://t.me/chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Telegram — @chefe_fp_vieira</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://t.me/SalaFreeIATrading" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Telegram — Sala Free IA Trading</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://www.youtube.com/@chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>YouTube — @chefe_fp_vieira</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://instagram.com/f.vieiraaaa" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Instagram — @f.vieiraaaa</span>
+              <span class="btn-icon">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 16 — FAQ -->
+      <section class="ebook-chapter page-break-before" id="secao-16">
+        <div class="chapter-header">
+          <span class="chapter-badge">Seção 16</span>
+          <h2 class="chapter-title">Perguntas Frequentes (FAQ)</h2>
+        </div>
+        <div class="prose faq-list">
+          <details class="faq-item">
+            <summary>O ebook Millionaire Affiliate Traders é gratuito?</summary>
+            <p>Sim. O acesso ao material disponibilizado neste projeto é gratuito.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso ter experiência para começar?</summary>
+            <p>Não é preciso ter experiência para estudar os conceitos. Isso não significa que negociar seja simples ou apropriado para todos.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O que é CPA e o que é RevShare?</summary>
+            <p>CPA é um valor fixo por ação elegível cumprida pelo usuário indicado. RevShare é um percentual sobre a receita gerada pelos indicados enquanto estiverem ativos. Há também modelos híbridos. Veja a Seção 03.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Qual a diferença entre afiliado e subafiliado?</summary>
+            <p>O afiliado indica usuários diretamente. O subafiliado é um afiliado indicado por outro afiliado; quem o indicou pode receber um percentual sobre as comissões geradas por ele, geralmente entre 5% e 10%, conforme as regras de cada programa. Veja a Seção 04.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O que são opções binárias?</summary>
+            <p>São contratos cujo pagamento depende de uma condição sobre o preço de um ativo em determinado momento. A estrutura pode levar à perda total do valor arriscado em uma operação.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O que é Forex?</summary>
+            <p>É o mercado de câmbio, no qual moedas são negociadas em pares. Produtos alavancados podem ampliar perdas rapidamente.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O que são criptomoedas?</summary>
+            <p>Ativos digitais negociados em mercados voláteis, cujo preço pode variar bastante em pouco tempo.</p>
+          </details>
+          <details class="faq-item">
+            <summary>A Royal Binary é uma corretora?</summary>
+            <p>Não. Neste material, a Royal Binary é apresentada em categoria própria — "Plataformas de Investimentos e Operação por Traders" — e não como corretora. Condições, regras e riscos devem ser confirmados nos canais oficiais. Veja as Seções 09 e 10.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Existe garantia de lucro ou de comissões?</summary>
+            <p>Não. Não há garantia de lucro, de aprovação em programas de afiliados nem de remuneração por indicação. Resultados dependem das regras de cada programa, da atividade real dos indicados e da qualidade da divulgação.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Posso perder dinheiro?</summary>
+            <p>Sim. Você pode perder parte ou todo o capital usado em operações. Nunca arrisque dinheiro destinado a despesas essenciais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>É possível ganhar mais de R$ 20.000 por semana?</summary>
+            <p>Essa é uma pergunta, não uma promessa. Não existe garantia de rendimento, e os resultados — quando existem — dependem de muitos fatores. Comissões de afiliados e resultados de investimentos são coisas diferentes e não devem ser misturados.</p>
+          </details>
         </div>
       </section>
 
@@ -1474,14 +2070,6 @@
           </p>
 
           <div class="contact-grid">
-            <!-- WHATSAPP -->
-            <a href="https://wa.me/5532984167034" target="_blank" rel="noopener noreferrer" class="contact-card">
-              <div style="font-size: 1.6rem;">💬</div>
-              <div class="contact-info">
-                <h5>WhatsApp Oficial</h5>
-                <p>+55 32 98416-7034</p>
-              </div>
-            </a>
 
             <!-- TELEGRAM -->
             <a href="https://t.me/chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="contact-card">
@@ -1500,14 +2088,35 @@
                 <p>@f.vieiraaaa</p>
               </div>
             </a>
+
+            <!-- TELEGRAM — SALA FREE IA TRADING -->
+            <a href="https://t.me/SalaFreeIATrading" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div style="font-size: 1.6rem;">✈️</div>
+              <div class="contact-info">
+                <h5>Telegram — Sala Free IA Trading</h5>
+                <p>t.me/SalaFreeIATrading</p>
+              </div>
+            </a>
+
+            <!-- YOUTUBE -->
+            <a href="https://www.youtube.com/@chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div style="font-size: 1.6rem;">▶️</div>
+              <div class="contact-info">
+                <h5>YouTube</h5>
+                <p>@chefe_fp_vieira</p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
 
       <!-- AVISO IMPORTANTE -->
-      <section class="ebook-chapter" id="aviso">
+      <section class="ebook-chapter" id="secao-17">
         <div class="callout callout-warning" style="margin-top: 2rem;">
-          <h4>⚖️ AVISO LEGAL E REGULATÓRIO IMPORTANTE</h4>
+          <h4>⚖️ AVISO DE RISCOS E TRANSPARÊNCIA</h4>
+          <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.6; margin-bottom: 0.8rem;">
+            O Millionaire Affiliate Traders é um projeto educativo sobre marketing de afiliados, subafiliados e plataformas financeiras. Alguns links disponibilizados neste material são links de parceria. O responsável pelo projeto poderá receber comissões quando usuários realizarem ações elegíveis por meio desses links, conforme as regras de cada programa. A existência de uma parceria comercial não representa recomendação de investimento.
+          </p>
           <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.6; margin-bottom: 0.8rem;">
             Este ebook tem finalidade <strong>exclusivamente educativa e informativa</strong>. Não constitui recomendação individual de investimento, consultoria financeira, promessa de rentabilidade ou garantia de aprovação em programas de afiliados.
           </p>
