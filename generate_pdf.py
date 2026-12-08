@@ -1017,7 +1017,7 @@ def build_pdf():
 
     # Box Capturas pendentes (espaços para prints reais)
     prints_data = [[
-        Paragraph("<b>Capturas pendentes:</b> não há prints oficiais de cadastro nos arquivos fornecidos. Inserir aqui screenshots reais fornecidos pela Royal Binary, após remover dados pessoais. Não use imagens de saldo, depósito, saque ou resultado como prova de ganhos.<br/><br/><b>[ESPAÇO PARA PRINT REAL 1 — tela de cadastro da Royal Binary]</b><br/><b>[ESPAÇO PARA PRINT REAL 2 — painel da plataforma após o login]</b><br/><b>[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável]</b>", callout_green_text)
+        Paragraph("<b>Capturas pendentes — espaços reservados para prints reais da plataforma, a serem enviados pelo autor:</b> não há prints oficiais de cadastro nos arquivos fornecidos. Inserir aqui apenas screenshots reais da plataforma, enviados pelo autor, após remover dados pessoais. O projeto não usa prints falsos de saldos, depósitos, saques ou resultados — nenhum print deste tipo será incluído.<br/><br/><b>[ESPAÇO PARA PRINT REAL 1 — tela de cadastro da Royal Binary (print real, a ser enviado pelo autor)]</b><br/><b>[ESPAÇO PARA PRINT REAL 2 — painel da plataforma após o login (print real, a ser enviado pelo autor)]</b><br/><b>[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável (print real, a ser enviado pelo autor)]</b>", callout_green_text)
     ]]
     prints_table = Table(prints_data, colWidths=[18 * cm])
     prints_table.setStyle(TableStyle([
@@ -1062,6 +1062,75 @@ def build_pdf():
         ('LEFTPADDING', (0,0), (-1,-1), 8),
     ]))
     story.append(contatos_table)
+    story.append(Spacer(1, 10))
+
+    # Acompanhamento do projeto — sem coleta de e-mails
+    story.append(Paragraph(
+        "Para acompanhar atualizações do projeto, entre nos canais oficiais (<link href='https://t.me/chefe_fp_vieira'><font color='#38bdf8'><u>Telegram @chefe_fp_vieira</u></font></link>, "
+        "<link href='https://t.me/SalaFreeIATrading'><font color='#38bdf8'><u>Telegram Sala Free IA Trading</u></font></link>, "
+        "<link href='https://www.youtube.com/@chefe_fp_vieira'><font color='#38bdf8'><u>YouTube @chefe_fp_vieira</u></font></link> e "
+        "<link href='https://instagram.com/f.vieiraaaa'><font color='#38bdf8'><u>Instagram @f.vieiraaaa</u></font></link>). "
+        "Este material não coleta nem armazena e-mails — não há cadastro neste ebook.",
+        body_style
+    ))
+
+    # ==================== QUEM JÁ ESTÁ APRENDENDO ====================
+    story.append(Paragraph("QUEM JÁ ESTÁ APRENDENDO", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    depoimentos_data = [[
+        Paragraph("<b>[ESPAÇO RESERVADO PARA DEPOIMENTOS REAIS]</b><br/><br/>Espaço reservado para depoimentos reais de quem já estuda o material ou usa as plataformas do projeto. Depoimentos só serão publicados com autorização de quem enviou. Para enviar o seu, fale pelos canais oficiais.", callout_green_text)
+    ]]
+    depoimentos_table = Table(depoimentos_data, colWidths=[18 * cm])
+    depoimentos_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), dica_bg),
+        ('BOX', (0,0), (-1,-1), 1, dica_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 12),
+        ('RIGHTPADDING', (0,0), (-1,-1), 12),
+        ('TOPPADDING', (0,0), (-1,-1), 7),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 7),
+    ]))
+    story.append(depoimentos_table)
+    story.append(Spacer(1, 10))
+
+    # ==================== PERGUNTAS FREQUENTES (FAQ) ====================
+    story.append(Paragraph("PERGUNTAS FREQUENTES (FAQ)", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    story.append(Paragraph("Preciso de experiência para começar?", h2_style))
+    story.append(Paragraph(
+        "Não. Você não precisa ter experiência para estudar o material — ele foi feito para iniciantes. Mas é preciso "
+        "estudar as regras de cada plataforma e programa antes de qualquer decisão, e não há garantia de aprovação, "
+        "comissões ou resultados.",
+        body_style
+    ))
+
+    story.append(Paragraph("Este projeto é golpe?", h2_style))
+    story.append(Paragraph(
+        "Não há nenhuma promessa de lucro garantido neste projeto — e desconfie de qualquer pessoa que prometa isso. "
+        "O Millionaire Affiliate Traders é um projeto educativo sobre marketing de afiliados e plataformas financeiras. "
+        "Alguns links são de parceria e podem gerar comissões, conforme as regras de cada programa. Antes de depositar "
+        "qualquer valor em qualquer plataforma, confirme as condições nos canais oficiais e nunca invista dinheiro que "
+        "você não pode perder.",
+        body_style
+    ))
+
+    story.append(Paragraph("Preciso de dinheiro para começar?", h2_style))
+    story.append(Paragraph(
+        "Não, para estudar o material. O ebook é gratuito. Para operar no mercado financeiro, é preciso capital "
+        "próprio — e existe risco real de perder parte ou todo o valor. Como afiliado, é possível começar divulgando "
+        "os programas sem operar, mas as comissões dependem das regras de cada programa e não há garantia de aprovação "
+        "nem de remuneração.",
+        body_style
+    ))
+
+    story.append(Paragraph("Quanto tempo leva para ver resultados?", h2_style))
+    story.append(Paragraph(
+        "Não existe prazo garantido. Resultados — quando existem — dependem do estudo, da consistência, da qualidade "
+        "da divulgação e das regras de cada programa e plataforma. Quem promete resultado em um prazo certo está "
+        "vendendo uma ilusão: o objetivo deste guia é ensinar o caminho, não prometer a chegada.",
+        body_style
+    ))
     story.append(Spacer(1, 10))
 
     # AVISO DE TRANSPARÊNCIA (texto exato) + AVISO LEGAL FINAL
