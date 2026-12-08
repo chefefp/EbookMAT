@@ -1044,6 +1044,10 @@ def build_pdf():
             Paragraph('<link href="https://t.me/SalaFreeIATrading"><font color="#38bdf8"><u>Sala Free IA Trading (Canal no Telegram)</u></font></link>', link_style)
         ],
         [
+            Paragraph("💬 <b>WhatsApp:</b>", table_green_style),
+            Paragraph('<link href="https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r"><font color="#38bdf8"><u>Grupo no WhatsApp (Entrar no grupo)</u></font></link>', link_style)
+        ],
+        [
             Paragraph("▶️ <b>YouTube:</b>", table_gold_style),
             Paragraph('<link href="https://www.youtube.com/@chefe_fp_vieira"><font color="#38bdf8"><u>@chefe_fp_vieira (Canal no YouTube)</u></font></link>', link_style)
         ],

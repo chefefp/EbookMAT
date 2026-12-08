@@ -1242,7 +1242,7 @@
           <source src="Apresenta__o_do_ebook_MAT__0_28s9.mp4" type="video/mp4">
           Seu navegador não suporta a reprodução de vídeo.
         </video>
-        <p class="video-caption">Apresentação do ebook Millionaire Affiliate Traders — FP TRADER (33 segundos).</p>
+        <p class="video-caption">Apresentação do ebook Millionaire Affiliate Traders — FP TRADER, The Black Edition (10 segundos).</p>
       </section>
 
       <!-- BAIXAR O EBOOK -->
@@ -1253,63 +1253,39 @@
         </div>
         <div class="prose">
           <p>
-            O material é gratuito. Informe seu e-mail abaixo para liberar o acesso ao download do ebook e aos canais oficiais do projeto.
+            O material é gratuito. Baixe o ebook agora e entre na comunidade para acompanhar atualizações, sinais e novos conteúdos do projeto:
           </p>
-          <form id="form-baixar-ebook" class="email-capture" onsubmit="return liberarDownloadEbook(event)">
-            <input type="email" id="email-baixar-ebook" name="email" placeholder="Seu melhor e-mail" required aria-label="Seu e-mail">
-            <button type="submit" class="btn-action btn-action-primary">Liberar download</button>
-          </form>
-          <p id="email-erro" class="email-error" hidden>Digite um e-mail válido para liberar o download.</p>
-          <div id="acesso-liberado" hidden>
-            <p style="margin-top: 1.25rem;">
-              Acesso liberado! Baixe o ebook e acompanhe o projeto nos canais oficiais:
-            </p>
-            <div class="link-box">
-              <a href="Millionaire_Affiliate_Traders_FP_Trader.pdf" download="Millionaire_Affiliate_Traders_FP_Trader.pdf" class="link-btn">
-                <span>Baixar o ebook completo em PDF</span>
-                <span class="btn-icon">↓</span>
-              </a>
-              <a href="https://t.me/chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <span>Telegram — @chefe_fp_vieira</span>
-                <span class="btn-icon">↗</span>
-              </a>
-              <a href="https://t.me/SalaFreeIATrading" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <span>Telegram — Sala Free IA Trading</span>
-                <span class="btn-icon">↗</span>
-              </a>
-              <a href="https://www.youtube.com/@chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <span>YouTube — @chefe_fp_vieira</span>
-                <span class="btn-icon">▶</span>
-              </a>
-              <a href="https://instagram.com/f.vieiraaaa" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <span>Instagram — @f.vieiraaaa</span>
-                <span class="btn-icon">↗</span>
-              </a>
-            </div>
-            <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">
-              Seu e-mail não é enviado nem armazenado por este site — não há servidor de cadastro. Ele só libera o acesso ao material nesta página. Para receber atualizações, entre nos canais oficiais acima.
-            </p>
+          <div class="link-box">
+            <a href="Millionaire_Affiliate_Traders_FP_Trader.pdf" download="Millionaire_Affiliate_Traders_FP_Trader.pdf" class="link-btn">
+              <span>Baixar o ebook completo em PDF</span>
+              <span class="btn-icon">↓</span>
+            </a>
+            <a href="https://t.me/SalaFreeIATrading" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Entrar no canal no Telegram — Sala Free IA Trading</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Entrar no grupo no WhatsApp</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://t.me/chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Telegram — @chefe_fp_vieira</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="https://www.youtube.com/@chefe_fp_vieira" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>YouTube — @chefe_fp_vieira</span>
+              <span class="btn-icon">▶</span>
+            </a>
+            <a href="https://instagram.com/f.vieiraaaa" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <span>Instagram — @f.vieiraaaa</span>
+              <span class="btn-icon">↗</span>
+            </a>
           </div>
+          <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">
+            Sem cadastro e sem e-mail: é só baixar o ebook e entrar no Telegram ou no grupo do WhatsApp para acompanhar o projeto.
+          </p>
         </div>
       </section>
-      <script>
-        function liberarDownloadEbook(event) {
-          event.preventDefault();
-          var input = document.getElementById('email-baixar-ebook');
-          var erro = document.getElementById('email-erro');
-          var email = (input.value || '').trim();
-          var valido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-          if (!valido) {
-            erro.hidden = false;
-            input.focus();
-            return false;
-          }
-          erro.hidden = true;
-          document.getElementById('form-baixar-ebook').hidden = true;
-          document.getElementById('acesso-liberado').hidden = false;
-          return false;
-        }
-      </script>
 
       <!-- MINHA HISTÓRIA — O AUTOR -->
       <section class="ebook-chapter page-break-before story-section" id="historia">
@@ -2653,6 +2629,15 @@
               <div class="contact-info">
                 <h5>Telegram — Sala Free IA Trading</h5>
                 <p>t.me/SalaFreeIATrading</p>
+              </div>
+            </a>
+
+            <!-- WHATSAPP — GRUPO -->
+            <a href="https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div style="font-size: 1.6rem;">💬</div>
+              <div class="contact-info">
+                <h5>Grupo no WhatsApp</h5>
+                <p>Entrar no grupo</p>
               </div>
             </a>
 

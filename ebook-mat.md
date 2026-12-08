@@ -397,10 +397,11 @@ Diversificação não elimina risco; stop-loss pode sofrer execução diferente 
 | :--- | :--- |
 | **Telegram** | [@chefe_fp_vieira — Mensagem direta no Telegram](https://t.me/chefe_fp_vieira) |
 | **Telegram** | [Sala Free IA Trading — Canal no Telegram](https://t.me/SalaFreeIATrading) |
+| **WhatsApp** | [Grupo no WhatsApp — Entrar no grupo](https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r) |
 | **YouTube** | [@chefe_fp_vieira — Canal no YouTube](https://www.youtube.com/@chefe_fp_vieira) |
 | **Instagram** | [@f.vieiraaaa — Siga e envie direct no Instagram](https://instagram.com/f.vieiraaaa) |
 
-Para acompanhar atualizações do projeto, entre nos canais oficiais ([Telegram @chefe_fp_vieira](https://t.me/chefe_fp_vieira), [Telegram Sala Free IA Trading](https://t.me/SalaFreeIATrading), [YouTube @chefe_fp_vieira](https://www.youtube.com/@chefe_fp_vieira) e [Instagram @f.vieiraaaa](https://instagram.com/f.vieiraaaa)). Este material não coleta nem armazena e-mails — não há cadastro neste ebook.
+Para acompanhar atualizações do projeto, entre nos canais oficiais ([Telegram @chefe_fp_vieira](https://t.me/chefe_fp_vieira), [Telegram Sala Free IA Trading](https://t.me/SalaFreeIATrading), [grupo no WhatsApp](https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r), [YouTube @chefe_fp_vieira](https://www.youtube.com/@chefe_fp_vieira) e [Instagram @f.vieiraaaa](https://instagram.com/f.vieiraaaa)). Este material não coleta nem armazena e-mails — não há cadastro neste ebook.
 
 ---
 
