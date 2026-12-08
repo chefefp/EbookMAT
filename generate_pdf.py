@@ -50,7 +50,7 @@ class NumberedCanvas(canvas.Canvas):
         # Cabeçalho - Título em Esmeralda Neon
         self.setFont("Helvetica-Bold", 8)
         self.setFillColor(colors.HexColor("#10b981"))
-        self.drawString(1.5 * cm, A4[1] - 1.15 * cm, "MILLIONAIRE AFFILIATE TRADERS")
+        self.drawString(1.5 * cm, A4[1] - 1.15 * cm, "MILLIONAIRE AFFILIATE TRADERS — THE BLACK EDITION")
 
         # Cabeçalho - Autor em Dourado
         self.setFont("Helvetica", 8)
@@ -76,11 +76,14 @@ class NumberedCanvas(canvas.Canvas):
 def build_pdf():
     base_dir = os.path.dirname(os.path.abspath(__file__))
     pdf_filename = os.path.join(base_dir, "Millionaire_Affiliate_Traders_FP_Trader.pdf")
-    cover_image_path = os.path.join(base_dir, "capa_ebook.jpg")
+    cover_image_path = os.path.join(base_dir, "capa_black_edition.jpg")
+    if not os.path.exists(cover_image_path):
+        cover_image_path = os.path.join(base_dir, "capa_ebook.jpg")
     if not os.path.exists(cover_image_path):
         cover_image_path = os.path.join(
             os.path.dirname(base_dir), "media_library", "image", "capa_ebook.jpg"
         )
+    author_photo_path = os.path.join(base_dir, "FP_TRADER.jpeg")
 
     doc = SimpleDocTemplate(
         pdf_filename,
@@ -267,6 +270,7 @@ def build_pdf():
     else:
         story.append(Spacer(1, 4 * cm))
         story.append(Paragraph("MILLIONAIRE AFFILIATE TRADERS", title_style))
+        story.append(Paragraph("FP TRADER — THE BLACK EDITION", subtitle_style))
         story.append(Paragraph("O guia gratuito para começar no mercado de afiliados de corretoras", subtitle_style))
         story.append(Paragraph("FP TRADER — Felipe Vieira", h2_style))
 
@@ -274,7 +278,7 @@ def build_pdf():
 
     # ==================== PÁGINA 2: BOAS-VINDAS & SUMÁRIO ====================
     story.append(Paragraph("BOAS-VINDAS", title_style))
-    story.append(Paragraph("Mensagem do Autor — FP TRADER (Felipe Vieira)", subtitle_style))
+    story.append(Paragraph("MILLIONAIRE AFFILIATE TRADERS — FP TRADER, THE BLACK EDITION", subtitle_style))
     story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
 
     story.append(Paragraph("<b>Seja muito bem-vindo ao Millionaire Affiliate Traders!</b>", body_style))
@@ -336,6 +340,10 @@ def build_pdf():
         [Paragraph("<b>Capítulo 04</b>", table_gold_style), Paragraph("Forex — Mercado Cambial (Fotmarkets, Exness)", table_cell_style)],
         [Paragraph("<b>Capítulo 05</b>", table_gold_style), Paragraph("Como Construir sua Rede de Afiliados (Instagram, TikTok, YT, Telegram)", table_cell_style)],
         [Paragraph("<b>Capítulo 06</b>", table_gold_style), Paragraph("Plano de Ação Prático para Iniciantes (Roteiro de 7 Dias)", table_cell_style)],
+        [Paragraph("<b>Minha História</b>", table_gold_style), Paragraph("Limitações Não Definem Até Onde Você Pode Chegar", table_cell_style)],
+        [Paragraph("<b>Potencial e Riscos</b>", table_gold_style), Paragraph("Entenda o Potencial e os Riscos das Opções Binárias", table_cell_style)],
+        [Paragraph("<b>Onde Você Quer Chegar?</b>", table_gold_style), Paragraph("Objetivos, Visão de Futuro e Primeiros Passos", table_cell_style)],
+        [Paragraph("<b>Os 3 Modelos</b>", table_gold_style), Paragraph("Trading, Operação por Traders e Marketing de Afiliados", table_cell_style)],
         [Paragraph("<b>Royal Binary</b>", table_gold_style), Paragraph("Plataformas de Investimentos e Operação por Traders", table_cell_style)],
         [Paragraph("<b>Canais</b>", table_green_style), Paragraph("Contatos Oficiais, Comunidade & Aviso de Transparência", table_cell_style)],
     ]
@@ -349,6 +357,73 @@ def build_pdf():
         ('LEFTPADDING', (0,0), (-1,-1), 10),
     ]))
     story.append(sumario_table)
+
+    story.append(PageBreak())
+
+    # ==================== MINHA HISTÓRIA ====================
+    story.append(Paragraph("MINHA HISTÓRIA: LIMITAÇÕES NÃO DEFINEM ATÉ ONDE VOCÊ PODE CHEGAR", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    if os.path.exists(author_photo_path):
+        story.append(Image(author_photo_path, width=13.0 * cm, height=7.22 * cm))
+        story.append(Paragraph("Foto real do autor: Felipe Vieira (FP TRADER) com a máscara Anonymous dourada.", ParagraphStyle('CaptionDark', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8.5, leading=12, textColor=text_muted, spaceBefore=3, spaceAfter=10)))
+    cadeirante_photo_path = os.path.join(base_dir, "felipe-cadeirante-mascara.jpg")
+    if os.path.exists(cadeirante_photo_path):
+        story.append(Image(cadeirante_photo_path, width=11.0 * cm, height=14.6 * cm))
+        story.append(Paragraph("Foto real do autor: Felipe Vieira (FP TRADER), cadeirante, com a máscara Anonymous dourada.", ParagraphStyle('CaptionDark2', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8.5, leading=12, textColor=text_muted, spaceBefore=3, spaceAfter=10)))
+    story.append(Paragraph(
+        "Meu nome é <b>Felipe Vieira</b>, conhecido como <b>FP TRADER</b>.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Eu sou uma pessoa com paralisia cerebral e cadeirante. Tenho dificuldades para atividades físicas e na fala. "
+        "Mas nenhuma dessas dificuldades definiu quem eu sou — nem até onde eu posso chegar.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Hoje eu uso o <b>rastreamento ocular Tobii</b> para controlar o computador com os olhos. É assim que eu navego, "
+        "estudo, produzo conteúdo e trabalho com tecnologia — inclusive no mercado financeiro e no trading. A tecnologia "
+        "me deu uma maneira de buscar independência, desenvolver projetos e construir meus objetivos.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Eu encontrei na tecnologia um caminho para fazer o que muitos achavam impossível: aprender, criar, empreender e "
+        "crescer. Não foi rápido, não foi fácil — e continua não sendo. Mas cada passo que eu dou é uma prova de que "
+        "limites podem ser contornados quando existe determinação.",
+        body_style
+    ))
+
+    citacao_data = [[
+        Paragraph("<b>\"Eu não escolhi todas as dificuldades que encontrei pelo caminho, mas escolhi continuar buscando maneiras de realizar meus sonhos.\"</b>", callout_green_text)
+    ]]
+    citacao_table = Table(citacao_data, colWidths=[18 * cm])
+    citacao_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), dica_bg),
+        ('BOX', (0,0), (-1,-1), 1, dica_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 12),
+        ('RIGHTPADDING', (0,0), (-1,-1), 12),
+        ('TOPPADDING', (0,0), (-1,-1), 7),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 7),
+    ]))
+    story.append(citacao_table)
+    story.append(Spacer(1, 10))
+
+    story.append(Paragraph(
+        "Este ebook existe por causa dessa escolha. Ele não é sobre dinheiro fácil, nem sobre atalhos. É sobre "
+        "conhecimento, estratégia e consistência — as mesmas ferramentas que eu uso todos os dias para construir o meu futuro.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Se eu, com todas as minhas limitações, estou aqui construindo projetos, estudando o mercado e criando "
+        "oportunidades, você também pode começar. Não importa de onde você parte. Importa para onde você decide ir — "
+        "e o que você está disposto a aprender no caminho.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Determinação, coragem, fé em Deus, superação, independência, ambição, perseverança e visão de futuro: é com isso "
+        "que eu construo a minha história. E é isso que eu quero compartilhar com você.",
+        body_style
+    ))
 
     story.append(PageBreak())
 
@@ -497,6 +572,77 @@ def build_pdf():
     story.append(Paragraph("3. Acesse a área de estatísticas de parceiros: <link href='https://partners.vyontrade.com/estatisticas'><font color='#38bdf8'><u>partners.vyontrade.com/estatisticas</u></font></link>", bullet_style))
     story.append(Paragraph("4. Utilize o mesmo e-mail e senha cadastrados na corretora para entrar no painel.", bullet_style))
     story.append(Paragraph("5. Localize seu link de indicação e acompanhe seus relatórios de desempenho.", bullet_style))
+
+    story.append(PageBreak())
+
+    # ==================== POTENCIAL E RISCOS DAS OPÇÕES BINÁRIAS ====================
+    story.append(Paragraph("ENTENDA O POTENCIAL E OS RISCOS DAS OPÇÕES BINÁRIAS", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    story.append(Paragraph(
+        "Antes de operar, você precisa entender com números como funciona o risco de uma operação de opção binária. "
+        "Os exemplos abaixo são <b>ILUSTRATIVOS e HIPOTÉTICOS</b> — não são resultados reais, não são promessas e não "
+        "representam o que você vai ganhar ou perder.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Em uma operação de opção binária, você define um valor em risco. Se a operação vencer, você recebe o valor "
+        "investido de volta mais um lucro calculado sobre uma taxa de retorno. Se a operação perder, você perde "
+        "integralmente o valor investido.",
+        body_style
+    ))
+
+    risco_data = [
+        [
+            Paragraph("<b>Valor da operação</b>", table_header_style),
+            Paragraph("<b>Retorno hipotético de 70%</b>", table_header_style),
+            Paragraph("<b>Retorno hipotético de 80%</b>", table_header_style),
+            Paragraph("<b>Retorno hipotético de 90%</b>", table_header_style),
+        ],
+        [Paragraph("<b>R$ 10</b>", table_gold_style), Paragraph("Vence: +R$ 7,00 · Perde: −R$ 10,00", table_cell_style), Paragraph("Vence: +R$ 8,00 · Perde: −R$ 10,00", table_cell_style), Paragraph("Vence: +R$ 9,00 · Perde: −R$ 10,00", table_cell_style)],
+        [Paragraph("<b>R$ 50</b>", table_gold_style), Paragraph("Vence: +R$ 35,00 · Perde: −R$ 50,00", table_cell_style), Paragraph("Vence: +R$ 40,00 · Perde: −R$ 50,00", table_cell_style), Paragraph("Vence: +R$ 45,00 · Perde: −R$ 50,00", table_cell_style)],
+        [Paragraph("<b>R$ 100</b>", table_gold_style), Paragraph("Vence: +R$ 70,00 · Perde: −R$ 100,00", table_cell_style), Paragraph("Vence: +R$ 80,00 · Perde: −R$ 100,00", table_cell_style), Paragraph("Vence: +R$ 90,00 · Perde: −R$ 100,00", table_cell_style)],
+        [Paragraph("<b>R$ 500</b>", table_gold_style), Paragraph("Vence: +R$ 350,00 · Perde: −R$ 500,00", table_cell_style), Paragraph("Vence: +R$ 400,00 · Perde: −R$ 500,00", table_cell_style), Paragraph("Vence: +R$ 450,00 · Perde: −R$ 500,00", table_cell_style)],
+        [Paragraph("<b>R$ 1.000</b>", table_gold_style), Paragraph("Vence: +R$ 700,00 · Perde: −R$ 1.000,00", table_cell_style), Paragraph("Vence: +R$ 800,00 · Perde: −R$ 1.000,00", table_cell_style), Paragraph("Vence: +R$ 900,00 · Perde: −R$ 1.000,00", table_cell_style)],
+    ]
+    risco_table = Table(risco_data, colWidths=[3.0 * cm, 5.0 * cm, 5.0 * cm, 5.0 * cm])
+    risco_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,0), table_header_bg),
+        ('ROWBACKGROUNDS', (0,1), (-1,-1), [bg_surface, bg_elevated]),
+        ('GRID', (0,0), (-1,-1), 0.5, border_slate),
+        ('BOX', (0,0), (-1,-1), 1, border_slate),
+        ('TOPPADDING', (0,0), (-1,-1), 4),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 4),
+        ('LEFTPADDING', (0,0), (-1,-1), 6),
+    ]))
+    story.append(risco_table)
+    story.append(Spacer(1, 10))
+
+    story.append(Paragraph("Exemplo detalhado", h2_style))
+    story.append(Paragraph(
+        "Operação de <b>R$ 100 com retorno hipotético de 80%</b>: se vencer, você recebe os R$ 100 de volta + "
+        "<b>lucro líquido de R$ 80</b>. Se perder, você tem um <b>prejuízo de R$ 100</b> — o valor inteiro da operação.",
+        body_style
+    ))
+
+    story.append(Paragraph("Cenários positivos e negativos", h2_style))
+    story.append(Paragraph("• <b>Cenário positivo:</b> 3 operações de R$ 100 vencidas a 80% geram R$ 240 de lucro líquido hipotético — mas isso não significa que as próximas também vão vencer.", bullet_style))
+    story.append(Paragraph("• <b>Cenário negativo:</b> 5 operações de R$ 100 perdidas em sequência geram <b>R$ 500 de prejuízo</b>. Sequências de perdas acontecem e podem ser maiores do que você espera.", bullet_style))
+    story.append(Paragraph("• <b>Cenário misto:</b> vencer 6 de 10 operações de R$ 100 a 80% gera R$ 480 de lucro e R$ 400 de perda — resultado líquido hipotético de apenas R$ 80. Ou seja: <b>ganhar mais da metade das operações não é garantia de lucro</b>, porque o pagamento é assimétrico — a perda é sempre maior que o ganho de uma operação do mesmo valor.", bullet_style))
+
+    risco_aviso_data = [[
+        Paragraph("⚠️ <b>O que você precisa saber:</b> os percentuais desta tabela são apenas ilustrativos. A taxa de retorno real depende da plataforma, do ativo, do prazo e das condições de mercado no momento da operação. O valor em risco pode ser perdido integralmente. Ganhar várias operações não é garantido. Não existe estratégia infalível nem renda semanal garantida. Este material não apresenta resultados reais do autor nem de clientes, comprovantes ou valores de ganhos. Os números acima são apenas exemplos matemáticos para você entender o mecanismo de risco.", callout_text)
+    ]]
+    risco_aviso_table = Table(risco_aviso_data, colWidths=[18 * cm])
+    risco_aviso_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), alerta_bg),
+        ('BOX', (0,0), (-1,-1), 1, alerta_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 10),
+        ('RIGHTPADDING', (0,0), (-1,-1), 10),
+        ('TOPPADDING', (0,0), (-1,-1), 6),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 6),
+    ]))
+    story.append(risco_aviso_table)
 
     story.append(PageBreak())
 
@@ -672,6 +818,107 @@ def build_pdf():
     ]))
     story.append(cronograma_table)
     story.append(Spacer(1, 10))
+
+    story.append(PageBreak())
+
+    # ==================== ONDE VOCÊ QUER CHEGAR? ====================
+    story.append(Paragraph("ONDE VOCÊ QUER CHEGAR?", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    story.append(Paragraph(
+        "Antes de começar, pare e pense: onde você quer chegar? Ter clareza sobre o seu objetivo muda completamente a "
+        "forma como você estuda, escolhe plataformas e constrói sua rotina.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "Alguns objetivos que este material pode ajudar você a buscar, com estudo e consistência ao longo do tempo:",
+        body_style
+    ))
+    story.append(Paragraph("• <b>Construir uma fonte de renda com afiliados</b>, indicando plataformas e ajudando outras pessoas a conhecerem o mercado.", bullet_style))
+    story.append(Paragraph("• <b>Desenvolver uma audiência própria</b>, criando conteúdo educativo nas redes sociais.", bullet_style))
+    story.append(Paragraph("• <b>Formar uma rede de parceiros</b>, com afiliados e subafiliados trabalhando junto com você.", bullet_style))
+    story.append(Paragraph("• <b>Aprender o mercado financeiro</b>, entendendo como funcionam trading, Forex e criptomoedas.", bullet_style))
+    story.append(Paragraph("• <b>Criar negócios digitais</b>, usando o conhecimento de marketing e do mercado para gerar novas oportunidades.", bullet_style))
+    story.append(Paragraph("• <b>Buscar independência financeira ao longo do tempo</b>, com paciência, estudo e trabalho consistente.", bullet_style))
+    story.append(Spacer(1, 6))
+
+    frases_data = [[
+        Paragraph(
+            "<b>Seu futuro financeiro não precisa ser uma repetição do seu passado.</b><br/><br/>"
+            "<b>Grandes mudanças começam quando você decide aprender algo novo.</b><br/><br/>"
+            "<b>Conhecimento, estratégia e consistência podem abrir caminhos que você ainda não imaginou.</b><br/><br/>"
+            "<b>Você não precisa conhecer todas as respostas para começar a estudar.</b><br/><br/>"
+            "<b>Construa habilidades, desenvolva sua audiência e descubra as oportunidades do mercado digital.</b><br/><br/>"
+            "<b>Não procure dinheiro fácil. Construa conhecimento para buscar oportunidades melhores.</b>",
+            callout_green_text
+        )
+    ]]
+    frases_table = Table(frases_data, colWidths=[18 * cm])
+    frases_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,-1), dica_bg),
+        ('BOX', (0,0), (-1,-1), 1, dica_border),
+        ('LEFTPADDING', (0,0), (-1,-1), 12),
+        ('RIGHTPADDING', (0,0), (-1,-1), 12),
+        ('TOPPADDING', (0,0), (-1,-1), 7),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 7),
+    ]))
+    story.append(frases_table)
+    story.append(Spacer(1, 10))
+    story.append(Paragraph(
+        "Nenhum desses objetivos acontece da noite para o dia — e nenhum deles é garantido. Mas cada um deles começa "
+        "com a mesma decisão: começar a aprender hoje.",
+        body_style
+    ))
+
+    story.append(PageBreak())
+
+    # ==================== OS 3 MODELOS ====================
+    story.append(Paragraph("OS 3 MODELOS: ENTENDA A DIFERENÇA", title_style))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=accent_green, spaceBefore=4, spaceAfter=12))
+
+    story.append(Paragraph(
+        "Neste material você vai encontrar três modelos diferentes. Eles não são a mesma coisa — e confundir um com o "
+        "outro é um dos erros mais comuns de quem está começando.",
+        body_style
+    ))
+
+    story.append(Paragraph("(A) Trading — você opera por conta própria", h2_style))
+    story.append(Paragraph(
+        "No trading, <b>os resultados vêm das suas próprias operações</b>. Você estuda o mercado, decide quando entrar "
+        "e sair, e assume o risco de cada operação. Você pode ganhar ou perder — e o valor em risco pode ser perdido "
+        "integralmente. Os capítulos 02, 03 e 04 tratam das plataformas onde você pode operar.",
+        body_style
+    ))
+
+    story.append(Paragraph("(B) Plataformas de investimentos com operação por traders — traders profissionais operam", h2_style))
+    story.append(Paragraph(
+        "Neste modelo, <b>traders profissionais operam conforme as regras da plataforma</b>. Você não opera diretamente: "
+        "a operação é realizada por terceiros, dentro das condições estabelecidas pela plataforma. Um exemplo apresentado "
+        "neste material é a <b>Royal Binary</b>, que tem capítulo próprio. Os detalhes — regras, condições, retiradas, "
+        "taxas e eventuais proteções — devem ser confirmados nos canais oficiais da plataforma. Não confunda este modelo "
+        "com trading próprio nem com renda garantida.",
+        body_style
+    ))
+
+    story.append(Paragraph("(C) Marketing de afiliados — você divulga e recebe comissões", h2_style))
+    story.append(Paragraph(
+        "No marketing de afiliados, você <b>divulga plataformas e recebe comissões</b> quando pessoas indicadas por você "
+        "realizam ações elegíveis, conforme as condições de cada programa (CPA, Revenue Share ou modelos híbridos). "
+        "A comissão depende das regras do programa e da atividade dos indicados. Indicar não garante comissões.",
+        body_style
+    ))
+
+    story.append(Paragraph("Não confunda os conceitos", h2_style))
+    story.append(Paragraph("• <b>Faturamento</b> não é lucro.", bullet_style))
+    story.append(Paragraph("• <b>Lucro de uma operação</b> não é o mesmo que <b>retorno de um investimento</b>.", bullet_style))
+    story.append(Paragraph("• <b>Retorno de uma operação</b> não é o mesmo que <b>comissão de afiliado</b>.", bullet_style))
+    story.append(Paragraph("• <b>Comissão de afiliado</b> não é ganho de trading.", bullet_style))
+    story.append(Spacer(1, 6))
+    story.append(Paragraph(
+        "Cada modelo tem riscos, regras e formas de remuneração diferentes. Entenda cada um separadamente antes de "
+        "decidir onde você vai atuar.",
+        body_style
+    ))
 
     story.append(PageBreak())
 

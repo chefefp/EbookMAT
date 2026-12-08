@@ -1,7 +1,19 @@
-# MILLIONAIRE AFFILIATE TRADERS 🚀
+# MILLIONAIRE AFFILIATE TRADERS — FP TRADER, THE BLACK EDITION 🚀
 **Autor:** FP TRADER — Felipe Vieira  
+**Edição:** THE BLACK EDITION (2026)  
 **Ano:** 2026  
 **Finalidade:** Material gratuito e educativo para distribuição em massa, captação de leads e geração de comissões como afiliado/subafiliado de corretoras.
+
+## 🖤 Identidade Black Edition
+
+A **Black Edition** é a reformulação premium do projeto: nova capa em arte digital (personagem ilustrado com máscara Anonymous dourada, fundo preto, gráficos em verde-esmeralda e detalhes dourados), história do autor, seção de potencial e riscos das opções binárias com exemplos numéricos ilustrativos, seção de objetivos "Onde Você Quer Chegar?" e a diferenciação dos 3 modelos (trading, operação por traders e marketing de afiliados). A capa da Black Edition é uma **ilustração gerada digitalmente — não é uma foto real do autor**. A foto real do autor é `FP_TRADER.jpeg`.
+
+### Novidades da Black Edition
+- **Minha História:** Felipe Vieira, pessoa com paralisia cerebral e cadeirante, usa rastreamento ocular Tobii para controlar o computador com os olhos e trabalhar com tecnologia, mercado financeiro e trading.
+- **Entenda o Potencial e os Riscos das Opções Binárias:** exemplos numéricos ilustrativos (R$ 10 a R$ 1.000, retornos hipotéticos de 70%, 80% e 90%), cenários positivos, negativos e de sequências de perdas — sempre deixando claro que os percentuais são apenas ilustrativos e que não existe estratégia infalível nem renda garantida.
+- **Onde Você Quer Chegar?:** objetivos aspiracionais (fonte de renda com afiliados, audiência própria, rede de parceiros, aprender mercado financeiro, negócios digitais, independência financeira ao longo do tempo).
+- **Os 3 Modelos:** (A) Trading, (B) Plataformas de Investimentos com Operação por Traders e (C) Marketing de Afiliados — sem confundir faturamento, lucro, retorno de operação e comissão de afiliado.
+- **Royal Binary em destaque**, em categoria própria de "Plataformas de Investimentos e Operação por Traders", nunca como corretora.
 
 ---
 
@@ -9,14 +21,17 @@
 
 | Arquivo | Descrição |
 | :--- | :--- |
-| **`Millionaire_Affiliate_Traders_FP_Trader.pdf`** | **Ebook completo em PDF (Tema Dark Trader)** com fundo escuro luxuoso, estética moderna (preto ônix, neon esmeralda, dourado âmbar e ciano), capa de alta definição, sumário, os 6 capítulos originais restaurados, capítulo próprio da Royal Binary e **links de afiliados 100% clicáveis**. Pronto para envio no Telegram e Google Drive. |
+| **`Millionaire_Affiliate_Traders_FP_Trader.pdf`** | **Ebook completo em PDF — THE BLACK EDITION (Tema Dark Trader)** com fundo escuro luxuoso, estética moderna (preto ônix, neon esmeralda, dourado âmbar e ciano), nova capa Black Edition em alta definição, sumário, os 6 capítulos originais restaurados, história do autor, seção de potencial e riscos, seção de objetivos, os 3 modelos, capítulo próprio da Royal Binary e **links de afiliados 100% clicáveis**. Pronto para envio no Telegram e Google Drive. |
 | **`index.html`** | **Ebook Web Interativo e Moderno** com tema Dark Trader luxuoso (preto ônix, neon esmeralda e dourado), barra de progresso de leitura, sumário flutuante dinâmico, checklist interativo dos 7 dias e botão de impressão/PDF. Pode ser aberto em qualquer navegador ou hospedado online. |
-| **`ebook-mat.md`** | Versão editável do ebook em Markdown, com os 6 capítulos originais restaurados, capítulo próprio da Royal Binary e aviso de transparência. |
-| **`capa_ebook.jpg`** | Imagem oficial da capa em alta resolução (aspecto 3:4) para usar em divulgações no Instagram, criativos de anúncios, carrosséis e miniaturas do YouTube. |
+| **`ebook-mat.md`** | Versão editável do ebook em Markdown — THE BLACK EDITION, com os 6 capítulos originais restaurados, história do autor, seção de potencial e riscos, seção de objetivos, os 3 modelos, capítulo próprio da Royal Binary e aviso de transparência. |
+| **`capa_black_edition.jpg`** | **Capa oficial da Black Edition** (1344×1792, aspecto 3:4): arte digital com personagem ilustrado de máscara Anonymous dourada, gráficos financeiros em verde-esmeralda e detalhes dourados. Ilustração — não é uma foto real do autor. |
+| **`FP_TRADER.jpeg`** | Foto real do autor, Felipe Vieira, com a máscara Anonymous dourada — usada na seção "Minha História" do ebook. |
+| **`capa_ebook.jpg`** | Capa anterior do ebook, preservada intacta. |
 | **`generate_pdf.py`** | Script Python automatizado (utilizando ReportLab) que compila e gera o PDF final. |
 | **`Millionaire_Affiliate_Traders_FP_Trader.original.pdf`** | PDF original de 7 páginas, preservado sem alterações. |
 | **`generate_pdf.original.py`** | Script original, preservado sem alterações. |
 | **`backup-2026-12-07/`** | Cópia de segurança dos arquivos originais, criada em 2026-12-07. |
+| **`backup-2026-12-08-black-edition/`** | Cópia de segurança dos arquivos antes da reformulação Black Edition, criada em 2026-12-08. Não apagar nem sobrescrever. |
 
 ---
 
@@ -61,6 +76,5 @@ Detalhes operacionais (regras, retiradas, taxas, proteção de capital) não sã
 
 ### Observações
 - Número de telefone, link direto de conversa e grupo de mensagens foram removidos do ebook, do gerador de PDF e deste README.
-- Não há referência à SpikeX nos arquivos do projeto (busca realizada em 2026-12-07/08).
 - A chamada de R$ 20.000 por semana é tratada como pergunta, sem garantia de rendimento, sem misturar investimento com comissões de afiliados e sem depoimentos.
 - Os tutoriais indicam espaços para prints reais; não foram criados prints falsos de saldos, depósitos, saques ou resultados.

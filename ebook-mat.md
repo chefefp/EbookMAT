@@ -1,6 +1,9 @@
 # MILLIONAIRE AFFILIATE TRADERS
-## Opções Binárias, Forex e Criptomoedas
+## FP TRADER — THE BLACK EDITION
+### Opções Binárias, Forex e Criptomoedas
 ### FP TRADER · Felipe Vieira
+
+> **Capa desta edição:** arte digital criada para a Black Edition, com personagem ilustrado usando máscara Anonymous dourada. A capa é uma ilustração — não é uma foto real do autor.
 
 > **É possível ganhar mais de R$ 20.000 por semana acompanhando traders, sem saber operar ou analisar gráficos?**
 >
@@ -36,8 +39,36 @@ Meu objetivo é compartilhar conhecimento, facilitar seu acesso aos programas of
 | **Capítulo 04** | Forex — Mercado Cambial (Fotmarkets, Exness) |
 | **Capítulo 05** | Como Construir sua Rede de Afiliados (Instagram, TikTok, YouTube, Telegram, Google Drive) |
 | **Capítulo 06** | Plano de Ação Prático para Iniciantes (Roteiro de 7 Dias) |
+| **Minha História** | Limitações Não Definem Até Onde Você Pode Chegar |
+| **Potencial e Riscos** | Entenda o Potencial e os Riscos das Opções Binárias |
+| **Onde Você Quer Chegar?** | Objetivos, Visão de Futuro e Primeiros Passos |
+| **Os 3 Modelos** | Trading, Operação por Traders e Marketing de Afiliados |
 | **Capítulo Royal Binary** | Plataformas de Investimentos e Operação por Traders — Royal Binary |
 | **Canais** | Contatos Oficiais, Comunidade & Aviso de Transparência |
+
+---
+
+## MINHA HISTÓRIA: LIMITAÇÕES NÃO DEFINEM ATÉ ONDE VOCÊ PODE CHEGAR.
+
+Meu nome é **Felipe Vieira**, conhecido como **FP TRADER**.
+
+Eu sou uma pessoa com paralisia cerebral e cadeirante. Tenho dificuldades para atividades físicas e na fala. Mas nenhuma dessas dificuldades definiu quem eu sou — nem até onde eu posso chegar.
+
+Hoje eu uso o **rastreamento ocular Tobii** para controlar o computador com os olhos. É assim que eu navego, estudo, produzo conteúdo e trabalho com tecnologia — inclusive no mercado financeiro e no trading. A tecnologia me deu uma maneira de buscar independência, desenvolver projetos e construir meus objetivos.
+
+Eu encontrei na tecnologia um caminho para fazer o que muitos achavam impossível: aprender, criar, empreender e crescer. Não foi rápido, não foi fácil — e continua não sendo. Mas cada passo que eu dou é uma prova de que limites podem ser contornados quando existe determinação.
+
+> **"Eu não escolhi todas as dificuldades que encontrei pelo caminho, mas escolhi continuar buscando maneiras de realizar meus sonhos."**
+
+Este ebook existe por causa dessa escolha. Ele não é sobre dinheiro fácil, nem sobre atalhos. É sobre conhecimento, estratégia e consistência — as mesmas ferramentas que eu uso todos os dias para construir o meu futuro.
+
+Se eu, com todas as minhas limitações, estou aqui construindo projetos, estudando o mercado e criando oportunidades, você também pode começar. Não importa de onde você parte. Importa para onde você decide ir — e o que você está disposto a aprender no caminho.
+
+Determinação, coragem, fé em Deus, superação, independência, ambição, perseverança e visão de futuro: é com isso que eu construo a minha história. E é isso que eu quero compartilhar com você.
+
+*Foto do autor: FP_TRADER.jpeg — foto real de Felipe Vieira com a máscara Anonymous dourada.*
+
+---
 
 ---
 
@@ -118,6 +149,45 @@ Euforia, medo de ficar de fora e tentativa de recuperar prejuízos podem levar a
 
 ---
 
+## ENTENDA O POTENCIAL E OS RISCOS DAS OPÇÕES BINÁRIAS
+
+Antes de operar, você precisa entender com números como funciona o risco de uma operação de opção binária. Os exemplos abaixo são **ILUSTRATIVOS e HIPOTÉTICOS** — não são resultados reais, não são promessas e não representam o que você vai ganhar ou perder.
+
+Em uma operação de opção binária, você define um valor em risco. Se a operação vencer, você recebe o valor investido de volta mais um lucro calculado sobre uma taxa de retorno. Se a operação perder, você perde integralmente o valor investido.
+
+### Tabela de exemplos ilustrativos
+
+| Valor da operação | Retorno hipotético de 70% | Retorno hipotético de 80% | Retorno hipotético de 90% |
+| :--- | :--- | :--- | :--- |
+| **R$ 10** | Vence: +R$ 7,00 · Perde: −R$ 10,00 | Vence: +R$ 8,00 · Perde: −R$ 10,00 | Vence: +R$ 9,00 · Perde: −R$ 10,00 |
+| **R$ 50** | Vence: +R$ 35,00 · Perde: −R$ 50,00 | Vence: +R$ 40,00 · Perde: −R$ 50,00 | Vence: +R$ 45,00 · Perde: −R$ 50,00 |
+| **R$ 100** | Vence: +R$ 70,00 · Perde: −R$ 100,00 | Vence: +R$ 80,00 · Perde: −R$ 100,00 | Vence: +R$ 90,00 · Perde: −R$ 100,00 |
+| **R$ 500** | Vence: +R$ 350,00 · Perde: −R$ 500,00 | Vence: +R$ 400,00 · Perde: −R$ 500,00 | Vence: +R$ 450,00 · Perde: −R$ 500,00 |
+| **R$ 1.000** | Vence: +R$ 700,00 · Perde: −R$ 1.000,00 | Vence: +R$ 800,00 · Perde: −R$ 1.000,00 | Vence: +R$ 900,00 · Perde: −R$ 1.000,00 |
+
+### Exemplo detalhado
+
+Operação de **R$ 100 com retorno hipotético de 80%**:
+
+- Se vencer: você recebe os R$ 100 de volta + **lucro líquido de R$ 80**.
+- Se perder: você tem um **prejuízo de R$ 100** — o valor inteiro da operação.
+
+### Cenários positivos e negativos
+
+- **Cenário positivo:** 3 operações de R$ 100 vencidas a 80% geram R$ 240 de lucro líquido hipotético — mas isso não significa que as próximas também vão vencer.
+- **Cenário negativo:** 5 operações de R$ 100 perdidas em sequência geram **R$ 500 de prejuízo**. Sequências de perdas acontecem e podem ser maiores do que você espera.
+- **Cenário misto:** vencer 6 de 10 operações de R$ 100 a 80% gera R$ 480 de lucro e R$ 400 de perda — resultado líquido hipotético de apenas R$ 80. Ou seja: **ganhar mais da metade das operações não é garantia de lucro**, porque o pagamento é assimétrico — a perda é sempre maior que o ganho de uma operação do mesmo valor.
+
+### O que você precisa saber antes de qualquer operação
+
+- Os percentuais desta tabela são **apenas ilustrativos**. A taxa de retorno real depende da plataforma, do ativo, do prazo e das condições de mercado no momento da operação.
+- **O valor em risco pode ser perdido integralmente.** Nunca opere com dinheiro que você precisa para viver.
+- **Ganhar várias operações não é garantido.** Resultados passados — seus ou de qualquer outra pessoa — não garantem resultados futuros.
+- **Não existe estratégia infalível nem renda semanal garantida.** Qualquer pessoa que prometa isso está mentindo para você.
+- Este material **não apresenta resultados reais** do autor nem de clientes, comprovantes ou valores de ganhos. Os números acima são apenas exemplos matemáticos para você entender o mecanismo de risco.
+
+---
+
 ## CAPÍTULO 03 — CRIPTOMOEDAS
 
 Criptomoedas são ativos digitais descentralizados conhecidos pela alta liquidez e volatilidade expressiva. Antes de operar ou indicar corretoras de criptomoedas, tenha total clareza sobre:
@@ -188,6 +258,62 @@ Cadastrar-se nos programas é apenas a primeira etapa. Para construir resultados
 | **Dia 05** | Produza seu primeiro conteúdo educativo (carrossel no Instagram ou vídeo explicativo no TikTok). |
 | **Dia 06** | Publique a apresentação do seu canal e disponibilize este ebook gratuito como isca digital. |
 | **Dia 07** | Analise as dúvidas recebidas dos seus seguidores e planeje os conteúdos da semana seguinte. |
+
+---
+
+## ONDE VOCÊ QUER CHEGAR?
+
+Antes de começar, pare e pense: onde você quer chegar? Ter clareza sobre o seu objetivo muda completamente a forma como você estuda, escolhe plataformas e constrói sua rotina.
+
+Alguns objetivos que este material pode ajudar você a buscar, com estudo e consistência ao longo do tempo:
+
+- **Construir uma fonte de renda com afiliados**, indicando plataformas e ajudando outras pessoas a conhecerem o mercado.
+- **Desenvolver uma audiência própria**, criando conteúdo educativo nas redes sociais.
+- **Formar uma rede de parceiros**, com afiliados e subafiliados trabalhando junto com você.
+- **Aprender o mercado financeiro**, entendendo como funcionam trading, Forex e criptomoedas.
+- **Criar negócios digitais**, usando o conhecimento de marketing e do mercado para gerar novas oportunidades.
+- **Buscar independência financeira ao longo do tempo**, com paciência, estudo e trabalho consistente.
+
+> **Seu futuro financeiro não precisa ser uma repetição do seu passado.**
+>
+> **Grandes mudanças começam quando você decide aprender algo novo.**
+>
+> **Conhecimento, estratégia e consistência podem abrir caminhos que você ainda não imaginou.**
+>
+> **Você não precisa conhecer todas as respostas para começar a estudar.**
+>
+> **Construa habilidades, desenvolva sua audiência e descubra as oportunidades do mercado digital.**
+>
+> **Não procure dinheiro fácil. Construa conhecimento para buscar oportunidades melhores.**
+
+Nenhum desses objetivos acontece da noite para o dia — e nenhum deles é garantido. Mas cada um deles começa com a mesma decisão: começar a aprender hoje.
+
+---
+
+## OS 3 MODELOS: ENTENDA A DIFERENÇA
+
+Neste material você vai encontrar três modelos diferentes. Eles não são a mesma coisa — e confundir um com o outro é um dos erros mais comuns de quem está começando.
+
+### (A) TRADING — você opera por conta própria
+
+No trading, **os resultados vêm das suas próprias operações**. Você estuda o mercado, decide quando entrar e sair, e assume o risco de cada operação. Você pode ganhar ou perder — e o valor em risco pode ser perdido integralmente. Os capítulos 02, 03 e 04 tratam das plataformas onde você pode operar.
+
+### (B) PLATAFORMAS DE INVESTIMENTOS COM OPERAÇÃO POR TRADERS — traders profissionais operam
+
+Neste modelo, **traders profissionais operam conforme as regras da plataforma**. Você não opera diretamente: a operação é realizada por terceiros, dentro das condições estabelecidas pela plataforma. Um exemplo apresentado neste material é a **Royal Binary**, que tem capítulo próprio. Os detalhes — regras, condições, retiradas, taxas e eventuais proteções — devem ser confirmados nos canais oficiais da plataforma. Não confunda este modelo com trading próprio nem com renda garantida.
+
+### (C) MARKETING DE AFILIADOS — você divulga e recebe comissões
+
+No marketing de afiliados, você **divulga plataformas e recebe comissões** quando pessoas indicadas por você realizam ações elegíveis, conforme as condições de cada programa (CPA, Revenue Share ou modelos híbridos). A comissão depende das regras do programa e da atividade dos indicados. Indicar não garante comissões.
+
+### Não confunda os conceitos
+
+- **Faturamento** não é lucro.
+- **Lucro de uma operação** não é o mesmo que **retorno de um investimento**.
+- **Retorno de uma operação** não é o mesmo que **comissão de afiliado**.
+- **Comissão de afiliado** não é ganho de trading.
+
+Cada modelo tem riscos, regras e formas de remuneração diferentes. Entenda cada um separadamente antes de decidir onde você vai atuar.
 
 ---
 
