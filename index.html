@@ -927,6 +927,20 @@
       transform: rotate(3deg);
       z-index: 2;
     }
+    /* A capa é 3:4 (retrato) e ficava cortada: a regra .cover-card img (width:100%)
+       vencia .cover-thumb e a imagem estourava a altura da foto do hero, sendo
+       cortada pelo overflow:hidden. A capa agora aparece inteira, flutuando
+       sobre a foto, sem corte. */
+    .cover-card.hero-photo { overflow: visible; }
+    .cover-card img.cover-thumb {
+      width: 140px;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      top: auto;
+      bottom: -12px;
+      right: 10px;
+    }
     .author-avatar-img {
       width: 42px;
       height: 42px;
