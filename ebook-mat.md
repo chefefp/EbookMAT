@@ -364,11 +364,19 @@ A Royal Binary também oferece oportunidades de parceria por meio de seu program
 
 **Etapa 5 — Pare antes de depositar.** Cadastro não exige que você negocie. Só considere qualquer movimentação depois de entender produto, termos, riscos e meios de retirada.
 
-> **Capturas pendentes — espaços reservados para prints reais da plataforma, a serem enviados pelo autor.** Não há prints oficiais de cadastro nos arquivos fornecidos. Inserir aqui apenas screenshots reais da plataforma, enviados pelo autor, após remover dados pessoais. O projeto não usa prints falsos de saldos, depósitos, saques ou resultados — nenhum print deste tipo será incluído.
+> **Capturas — prints reais da plataforma.** O print 1 (tela de cadastro da Royal Binary) e o print 2 (painel após o login, com dados pessoais ocultos) já estão incluídos abaixo. O print 3 continua reservado, a ser enviado pelo autor. Inserir aqui apenas screenshots reais da plataforma, após remover dados pessoais. O projeto não usa prints falsos de saldos, depósitos, saques ou resultados — nenhum print deste tipo será incluído.
 >
-> **[ESPAÇO PARA PRINT REAL 1 — tela de cadastro da Royal Binary (print real, a ser enviado pelo autor)]**
+> **Print real 1 — tela de cadastro da Royal Binary (captura real da página pública, em 08/12/2026):**
 >
-> **[ESPAÇO PARA PRINT REAL 2 — painel da plataforma após o login (print real, a ser enviado pelo autor)]**
+> ![Print real — tela de cadastro da Royal Binary](prints/print-royalbinary-cadastro.png)
+>
+> *Captura real da tela pública de criação de conta da Royal Binary, em 08/12/2026 — acesse pelo link oficial do projeto.*
+>
+> **Print real 2 — painel da plataforma após o login (print real do autor, em 08/12/2026, com saldo, dados de rentabilidade e nomes de outros usuários ocultos por privacidade):**
+>
+> ![Print real — painel da Royal Binary após o login](prints/print-royalbinary-painel.png)
+>
+> *Print real do painel da Royal Binary após o login, enviado pelo autor em 08/12/2026 — dados pessoais ocultos por privacidade.*
 >
 > **[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável (print real, a ser enviado pelo autor)]**
 

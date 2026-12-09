@@ -1015,9 +1015,21 @@ def build_pdf():
     story.append(Paragraph("<b>Etapa 4 — Confirme informações.</b> Forneça apenas dados verdadeiros pelos formulários oficiais. Não envie documentos por mensagens não verificadas.", bullet_style))
     story.append(Paragraph("<b>Etapa 5 — Pare antes de depositar.</b> Cadastro não exige que você negocie. Só considere qualquer movimentação depois de entender produto, termos, riscos e meios de retirada.", bullet_style))
 
-    # Box Capturas pendentes (espaços para prints reais)
+    # Print real 1 — tela de cadastro da Royal Binary (captura real da página pública)
+    royal_print_path = os.path.join(base_dir, "prints", "print-royalbinary-cadastro.png")
+    if os.path.exists(royal_print_path):
+        story.append(Image(royal_print_path, width=16.5 * cm, height=11.6 * cm))
+        story.append(Paragraph("Captura real da tela pública de criação de conta da Royal Binary, em 08/12/2026 — acesse pelo link oficial do projeto.", ParagraphStyle('CaptionRoyal', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8.5, leading=12, textColor=text_muted, spaceBefore=3, spaceAfter=10)))
+
+    # Print real 2 — painel da Royal Binary após o login (print real do autor, dados pessoais ocultos)
+    royal_panel_path = os.path.join(base_dir, "prints", "print-royalbinary-painel.png")
+    if os.path.exists(royal_panel_path):
+        story.append(Image(royal_panel_path, width=16.5 * cm, height=8.8 * cm))
+        story.append(Paragraph("Print real do painel da Royal Binary após o login, enviado pelo autor em 08/12/2026 — saldo, dados de rentabilidade e nomes de outros usuários ocultos por privacidade.", ParagraphStyle('CaptionRoyal2', parent=styles['Normal'], fontName='Helvetica-Oblique', fontSize=8.5, leading=12, textColor=text_muted, spaceBefore=3, spaceAfter=10)))
+
+    # Box Capturas pendentes (espaço para print real 3)
     prints_data = [[
-        Paragraph("<b>Capturas pendentes — espaços reservados para prints reais da plataforma, a serem enviados pelo autor:</b> não há prints oficiais de cadastro nos arquivos fornecidos. Inserir aqui apenas screenshots reais da plataforma, enviados pelo autor, após remover dados pessoais. O projeto não usa prints falsos de saldos, depósitos, saques ou resultados — nenhum print deste tipo será incluído.<br/><br/><b>[ESPAÇO PARA PRINT REAL 1 — tela de cadastro da Royal Binary (print real, a ser enviado pelo autor)]</b><br/><b>[ESPAÇO PARA PRINT REAL 2 — painel da plataforma após o login (print real, a ser enviado pelo autor)]</b><br/><b>[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável (print real, a ser enviado pelo autor)]</b>", callout_green_text)
+        Paragraph("<b>Captura pendente — espaço reservado para print real da plataforma, a ser enviado pelo autor:</b> os prints 1 (tela de cadastro da Royal Binary) e 2 (painel após o login, com dados pessoais ocultos) já estão incluídos acima. Inserir aqui apenas screenshots reais da plataforma, após remover dados pessoais. O projeto não usa prints falsos de saldos, depósitos, saques ou resultados — nenhum print deste tipo será incluído.<br/><br/><b>[ESPAÇO PARA PRINT REAL 3 — área de indicação/afiliados, se aplicável (print real, a ser enviado pelo autor)]</b>", callout_green_text)
     ]]
     prints_table = Table(prints_data, colWidths=[18 * cm])
     prints_table.setStyle(TableStyle([
