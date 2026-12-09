@@ -325,7 +325,7 @@ Conheça a Royal Binary, uma plataforma de investimentos que apresenta um modelo
 
 ### (A) Modelo de investimento
 
-A Royal Binary apresenta um modelo de operação realizado por traders profissionais. Os detalhes operacionais — regras, condições, retiradas, taxas e eventuais proteções — **devem ser confirmados nos canais oficiais da plataforma** antes de qualquer decisão. Este material não descreve regras operacionais, não afirma proteção de capital e não promete lucro garantido.
+A Royal Binary apresenta um modelo de operação realizado por traders profissionais. Os detalhes operacionais — regras, condições, retiradas, taxas e eventuais proteções — **devem ser confirmados nos canais oficiais da plataforma** antes de qualquer decisão. Os detalhes das seções (C), (D) e (E) abaixo vêm da apresentação oficial da plataforma. Este material não afirma proteção de capital e não promete lucro garantido.
 
 Antes de criar conta ou compartilhar dados, confirme domínio, termos, política de privacidade, suporte, custos, instrumentos disponíveis, restrições locais e entidade legal diretamente em fontes oficiais.
 
@@ -336,6 +336,40 @@ Antes de criar conta ou compartilhar dados, confirme domínio, termos, política
 ### (B) Programa de afiliados
 
 A Royal Binary também oferece oportunidades de parceria por meio de seu programa de afiliados. Programas de indicação podem usar diferentes regras de elegibilidade e remuneração. Uma comissão pode depender de contrato, atividade elegível e outros critérios; não presuma percentual, recorrência, valor, prazo ou aprovação. Indicar pessoas não garante comissões nem deve envolver pressão, omissão de risco ou alegações de lucro.
+
+> **Fonte dos detalhes abaixo:** apresentação oficial da Royal Binary, enviada pelo responsável do projeto em dezembro de 2026. Condições podem mudar — confirme sempre nos canais oficiais antes de qualquer decisão.
+
+**Fundador:** Sidnei Oliveira, trader desde 2019 e ex-sargento da Aeronáutica. Segundo a apresentação oficial, ele deixou a carreira militar em 2021 para se dedicar integralmente ao mercado financeiro, como trader e gestor de capital.
+
+### (C) Planos de investimento — segundo a apresentação oficial
+
+A divisão de lucros é de 50% para o investidor e 50% para a empresa, e os saques de rentabilidade acontecem nos dias 1 e 15 de cada mês.
+
+| Plano | Rentabilidade informada* | Prazo | Investimento |
+| :--- | :--- | :--- | :--- |
+| **Light** | 55% ao mês | 2 meses | US$ 12 a US$ 200 |
+| **Intermediário** | 60% ao mês | 4 meses | US$ 100 a US$ 500 |
+| **Avançado** | 67% ao mês | 12 meses | US$ 400 a US$ 3.000 |
+
+\* *Aviso da própria apresentação: os planos seguem uma política de rentabilidade variável, baseada no desempenho real do mercado. Os retornos podem variar conforme as condições econômicas e operacionais e **não são garantidos**. Rentabilidade informada não é promessa de ganho, e o capital investido pode ser perdido.*
+
+### (D) Programa de Gerentes — como ser afiliado e crescer a rede
+
+O Programa de Gerentes Parceiros recompensa quem indica novos investidores. Para participar, o interessado acessa a aba "Seja Nosso Sócio", preenche o formulário de inscrição e passa por uma análise de perfil — segundo o material, apenas pessoas comprometidas e alinhadas com os valores da empresa são aprovadas.
+
+- **Gerente Júnior — 7%** sobre todos os contratos ativos originados por ele. Requisito: aprovação no programa e primeiro contrato ativo.
+- **Gerente Black — 9%** sobre todos os contratos ativos aportados diretamente por ele. Requisito: atingir US$ 20.000 em contratos ativos.
+- **Comissão indireta:** 3% sobre os contratos ativos dos gerentes diretos, com 2%, 2% e 1,5% nos níveis seguintes, conforme a tabela do material oficial.
+- **Pagamentos:** comissões pagas às sextas-feiras, com processamento em até 3 dias úteis. Taxa de saque: 3% (Pix ou criptomoeda).
+
+*O material da plataforma traz simulações de comissionamento que pressupõem que cada indicado traga novos contratos em todos os níveis. São simulações, não resultados garantidos: a comissão real depende de contratos ativos reais, das regras do programa e da análise de perfil.*
+
+### (E) Cursos e ferramentas
+
+- **Curso Básico — gratuito:** fundamentos essenciais e primeiros passos práticos.
+- **Curso Avançado — R$ 500:** técnicas avançadas e estratégias aplicáveis.
+- **Mentoria Premium — R$ 5.000:** acompanhamento direto e personalizado, com 50% de comissão nas mentorias vendidas por você.
+- **Royal A.I. — R$ 120/mês:** ferramenta de inteligência artificial que, segundo o material, opera automaticamente em opções binárias na conta do usuário. O material afirma assertividade média de 93,5% — afirmação da empresa, não verificada por este projeto. Assertividade afirmada não garante resultados futuros.
 
 ### Links oficiais da Royal Binary
 
@@ -350,6 +384,7 @@ A Royal Binary também oferece oportunidades de parceria por meio de seu program
 - [Como começar na Royal Binary](https://youtu.be/w8OpK9lh2wE)
 - ["Ganhar dinheiro no automático?" — vídeo indicado](https://youtu.be/fYydBf3lunk)
 - [Sistema de renda residual](https://youtu.be/tz6vzZj7pQA)
+- [Vídeo-aula — Como ser gerente na Royal Binary e crescer sua rede (live do FP Trader)](https://youtu.be/fDq93MeBCPU)
 - [Playlist Royal Binary](https://www.youtube.com/playlist?list=PLPbHMc5960kCK0Jz17VnBq3ieKhwOxYJD)
 
 ### Tutorial de cadastro na Royal Binary

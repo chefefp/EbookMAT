@@ -942,8 +942,8 @@ def build_pdf():
     story.append(Paragraph(
         "A Royal Binary apresenta um modelo de operação realizado por traders profissionais. Os detalhes operacionais — "
         "regras, condições, retiradas, taxas e eventuais proteções — <b>devem ser confirmados nos canais oficiais da "
-        "plataforma</b> antes de qualquer decisão. Este material não descreve regras operacionais, não afirma proteção "
-        "de capital e não promete lucro garantido.",
+        "plataforma</b> antes de qualquer decisão. Os detalhes das seções (C), (D) e (E) abaixo vêm da apresentação "
+        "oficial da plataforma. Este material não afirma proteção de capital e não promete lucro garantido.",
         body_style
     ))
     story.append(Paragraph(
@@ -968,6 +968,123 @@ def build_pdf():
         "atividade elegível e outros critérios; não presuma percentual, recorrência, valor, prazo ou aprovação. "
         "Indicar pessoas não garante comissões nem deve envolver pressão, omissão de risco ou alegações de lucro.",
         body_style
+    ))
+    story.append(Paragraph(
+        "<b>Fonte dos detalhes abaixo:</b> apresentação oficial da Royal Binary, enviada pelo responsável do projeto "
+        "em dezembro de 2026. Condições podem mudar — confirme sempre nos canais oficiais antes de qualquer decisão.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "<b>Fundador:</b> Sidnei Oliveira, trader desde 2019 e ex-sargento da Aeronáutica. Segundo a apresentação "
+        "oficial, ele deixou a carreira militar em 2021 para se dedicar integralmente ao mercado financeiro, como "
+        "trader e gestor de capital.",
+        body_style
+    ))
+
+    story.append(Paragraph("(C) Planos de investimento — segundo a apresentação oficial", h2_style))
+    story.append(Paragraph(
+        "A divisão de lucros é de 50% para o investidor e 50% para a empresa, e os saques de rentabilidade acontecem "
+        "nos dias 1 e 15 de cada mês.",
+        body_style
+    ))
+    planos_data = [
+        [
+            Paragraph("<b>Plano</b>", table_header_style),
+            Paragraph("<b>Rentabilidade informada*</b>", table_header_style),
+            Paragraph("<b>Prazo</b>", table_header_style),
+            Paragraph("<b>Investimento</b>", table_header_style),
+        ],
+        [
+            Paragraph("<b>Light</b>", table_gold_style),
+            Paragraph("55% ao mês", table_cell_style),
+            Paragraph("2 meses", table_cell_style),
+            Paragraph("US$ 12 a US$ 200", table_cell_style),
+        ],
+        [
+            Paragraph("<b>Intermediário</b>", table_gold_style),
+            Paragraph("60% ao mês", table_cell_style),
+            Paragraph("4 meses", table_cell_style),
+            Paragraph("US$ 100 a US$ 500", table_cell_style),
+        ],
+        [
+            Paragraph("<b>Avançado</b>", table_gold_style),
+            Paragraph("67% ao mês", table_cell_style),
+            Paragraph("12 meses", table_cell_style),
+            Paragraph("US$ 400 a US$ 3.000", table_cell_style),
+        ],
+    ]
+    planos_table = Table(planos_data, colWidths=[3.6 * cm, 4.6 * cm, 2.6 * cm, 7.2 * cm])
+    planos_table.setStyle(TableStyle([
+        ('BACKGROUND', (0,0), (-1,0), table_header_bg),
+        ('ROWBACKGROUNDS', (0,1), (-1,-1), [bg_surface, bg_elevated]),
+        ('GRID', (0,0), (-1,-1), 0.5, border_slate),
+        ('BOX', (0,0), (-1,-1), 1, border_slate),
+        ('TOPPADDING', (0,0), (-1,-1), 4.5),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 4.5),
+        ('LEFTPADDING', (0,0), (-1,-1), 6),
+    ]))
+    story.append(planos_table)
+    story.append(Paragraph(
+        "*Aviso da própria apresentação: os planos seguem uma política de rentabilidade variável, baseada no "
+        "desempenho real do mercado. Os retornos podem variar conforme as condições econômicas e operacionais e "
+        "<b>não são garantidos</b>. Rentabilidade informada não é promessa de ganho, e o capital investido pode ser "
+        "perdido.",
+        body_style
+    ))
+
+    story.append(Paragraph("(D) Programa de Gerentes — como ser afiliado e crescer a rede", h2_style))
+    story.append(Paragraph(
+        "O Programa de Gerentes Parceiros recompensa quem indica novos investidores. Para participar, o interessado "
+        "acessa a aba \"Seja Nosso Sócio\", preenche o formulário de inscrição e passa por uma análise de perfil — "
+        "segundo o material, apenas pessoas comprometidas e alinhadas com os valores da empresa são aprovadas.",
+        body_style
+    ))
+    story.append(Paragraph(
+        "<b>Gerente Júnior — 7%</b> sobre todos os contratos ativos originados por ele. Requisito: aprovação no "
+        "programa e primeiro contrato ativo.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Gerente Black — 9%</b> sobre todos os contratos ativos aportados diretamente por ele. Requisito: atingir "
+        "US$ 20.000 em contratos ativos.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Comissão indireta:</b> 3% sobre os contratos ativos dos gerentes diretos, com 2%, 2% e 1,5% nos níveis "
+        "seguintes, conforme a tabela do material oficial.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Pagamentos:</b> comissões pagas às sextas-feiras, com processamento em até 3 dias úteis. Taxa de saque: "
+        "3% (Pix ou criptomoeda).",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "O material da plataforma traz simulações de comissionamento que pressupõem que cada indicado traga novos "
+        "contratos em todos os níveis. São simulações, não resultados garantidos: a comissão real depende de "
+        "contratos ativos reais, das regras do programa e da análise de perfil.",
+        body_style
+    ))
+
+    story.append(Paragraph("(E) Cursos e ferramentas", h2_style))
+    story.append(Paragraph(
+        "<b>Curso Básico — gratuito:</b> fundamentos essenciais e primeiros passos práticos.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Curso Avançado — R$ 500:</b> técnicas avançadas e estratégias aplicáveis.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Mentoria Premium — R$ 5.000:</b> acompanhamento direto e personalizado, com 50% de comissão nas "
+        "mentorias vendidas por você.",
+        bullet_style
+    ))
+    story.append(Paragraph(
+        "<b>Royal A.I. — R$ 120/mês:</b> ferramenta de inteligência artificial que, segundo o material, opera "
+        "automaticamente em opções binárias na conta do usuário. O material afirma assertividade média de 93,5% — "
+        "afirmação da empresa, não verificada por este projeto. Assertividade afirmada não garante resultados futuros.",
+        bullet_style
     ))
 
     story.append(Paragraph("Links oficiais da Royal Binary:", h2_style))
@@ -1006,6 +1123,7 @@ def build_pdf():
     story.append(Paragraph("• Como começar na Royal Binary: <link href='https://youtu.be/w8OpK9lh2wE'><font color='#38bdf8'><u>youtu.be/w8OpK9lh2wE</u></font></link>", bullet_style))
     story.append(Paragraph("• \"Ganhar dinheiro no automático?\" — vídeo indicado: <link href='https://youtu.be/fYydBf3lunk'><font color='#38bdf8'><u>youtu.be/fYydBf3lunk</u></font></link>", bullet_style))
     story.append(Paragraph("• Sistema de renda residual: <link href='https://youtu.be/tz6vzZj7pQA'><font color='#38bdf8'><u>youtu.be/tz6vzZj7pQA</u></font></link>", bullet_style))
+    story.append(Paragraph("• Vídeo-aula — Como ser gerente na Royal Binary e crescer sua rede (live do FP Trader): <link href='https://youtu.be/fDq93MeBCPU'><font color='#38bdf8'><u>youtu.be/fDq93MeBCPU</u></font></link>", bullet_style))
     story.append(Paragraph("• Playlist Royal Binary: <link href='https://www.youtube.com/playlist?list=PLPbHMc5960kCK0Jz17VnBq3ieKhwOxYJD'><font color='#38bdf8'><u>youtube.com/playlist — Royal Binary</u></font></link>", bullet_style))
 
     story.append(Paragraph("Tutorial de cadastro — Royal Binary", h2_style))
