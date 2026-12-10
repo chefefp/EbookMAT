@@ -44,6 +44,7 @@ Meu objetivo é compartilhar conhecimento, facilitar seu acesso aos programas of
 | **Onde Você Quer Chegar?** | Objetivos, Visão de Futuro e Primeiros Passos |
 | **Os 3 Modelos** | Trading, Operação por Traders e Marketing de Afiliados |
 | **Capítulo Royal Binary** | Plataformas de Investimentos e Operação por Traders — Royal Binary |
+| **Sala de Sinais** | FP TRADER | SINAIS AO VIVO — sinais ao vivo de opções binárias no Telegram |
 | **Canais** | Contatos Oficiais, Comunidade & Aviso de Transparência |
 
 ---
@@ -434,17 +435,28 @@ Diversificação não elimina risco; stop-loss pode sofrer execução diferente 
 
 ---
 
+## SALA DE SINAIS — FP TRADER | SINAIS AO VIVO
+
+A sala de sinais do projeto é o canal no Telegram **[FP TRADER | SINAIS AO VIVO](https://t.me/FPTraderSinais)** (t.me/FPTraderSinais).
+
+Lá são publicados os sinais ao vivo do projeto, com ativo, direção (COMPRA ou VENDA), horário de entrada, expiração e resultado (WIN ou LOSS), além do resumo de cada sessão.
+
+Os sinais usam a leitura SMC + ICT do projeto e são para opções binárias. **Sinais não são garantia de lucro.** Opções binárias são de altíssimo risco: você pode perder todo o valor investido em uma operação. Treine na conta demo antes de operar com dinheiro real e nunca opere com dinheiro que você não pode perder.
+
+---
+
 ## CANAIS — CONTATOS OFICIAIS & COMUNIDADE
 
 | Canal | Contato |
 | :--- | :--- |
 | **Telegram** | [@chefe_fp_vieira — Mensagem direta no Telegram](https://t.me/chefe_fp_vieira) |
 | **Telegram** | [Sala Free IA Trading — Canal no Telegram](https://t.me/SalaFreeIATrading) |
+| **Telegram** | [FP TRADER | SINAIS AO VIVO — Sala de sinais no Telegram](https://t.me/FPTraderSinais) |
 | **WhatsApp** | [Grupo no WhatsApp — Entrar no grupo](https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r) |
 | **YouTube** | [@chefe_fp_vieira — Canal no YouTube](https://www.youtube.com/@chefe_fp_vieira) |
 | **Instagram** | [@f.vieiraaaa — Siga e envie direct no Instagram](https://instagram.com/f.vieiraaaa) |
 
-Para acompanhar atualizações do projeto, entre nos canais oficiais ([Telegram @chefe_fp_vieira](https://t.me/chefe_fp_vieira), [Telegram Sala Free IA Trading](https://t.me/SalaFreeIATrading), [grupo no WhatsApp](https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r), [YouTube @chefe_fp_vieira](https://www.youtube.com/@chefe_fp_vieira) e [Instagram @f.vieiraaaa](https://instagram.com/f.vieiraaaa)). Este material não coleta nem armazena e-mails — não há cadastro neste ebook.
+Para acompanhar atualizações do projeto, entre nos canais oficiais ([Telegram @chefe_fp_vieira](https://t.me/chefe_fp_vieira), [Telegram Sala Free IA Trading](https://t.me/SalaFreeIATrading), [Telegram FP TRADER | SINAIS AO VIVO](https://t.me/FPTraderSinais), [grupo no WhatsApp](https://chat.whatsapp.com/Dx87aAYzHw05Xhs38VSM0r), [YouTube @chefe_fp_vieira](https://www.youtube.com/@chefe_fp_vieira) e [Instagram @f.vieiraaaa](https://instagram.com/f.vieiraaaa)). Este material não coleta nem armazena e-mails — não há cadastro neste ebook.
 
 ---
 
@@ -469,6 +481,10 @@ Não há nenhuma promessa de lucro garantido neste projeto — e desconfie de qu
 **Preciso de dinheiro para começar?**
 
 Não, para estudar o material. O ebook é gratuito. Para operar no mercado financeiro, é preciso capital próprio — e existe risco real de perder parte ou todo o valor. Como afiliado, é possível começar divulgando os programas sem operar, mas as comissões dependem das regras de cada programa e não há garantia de aprovação nem de remuneração.
+
+**Onde acompanho os sinais ao vivo?**
+
+Na sala de sinais no Telegram — [FP TRADER | SINAIS AO VIVO](https://t.me/FPTraderSinais). Lá são publicados os sinais ao vivo do projeto, com entrada, expiração e resultado. Sinais não são garantia de lucro: opções binárias são de altíssimo risco, você pode perder todo o valor investido. Treine na conta demo antes de operar com dinheiro real.
 
 **Quanto tempo leva para ver resultados?**
 

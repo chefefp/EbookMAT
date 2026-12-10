@@ -345,6 +345,7 @@ def build_pdf():
         [Paragraph("<b>Onde Você Quer Chegar?</b>", table_gold_style), Paragraph("Objetivos, Visão de Futuro e Primeiros Passos", table_cell_style)],
         [Paragraph("<b>Os 3 Modelos</b>", table_gold_style), Paragraph("Trading, Operação por Traders e Marketing de Afiliados", table_cell_style)],
         [Paragraph("<b>Royal Binary</b>", table_gold_style), Paragraph("Plataformas de Investimentos e Operação por Traders", table_cell_style)],
+        [Paragraph("<b>Sala de Sinais</b>", table_gold_style), Paragraph("FP TRADER | SINAIS AO VIVO — sinais ao vivo de opções binárias no Telegram", table_cell_style)],
         [Paragraph("<b>Canais</b>", table_green_style), Paragraph("Contatos Oficiais, Comunidade & Aviso de Transparência", table_cell_style)],
     ]
     sumario_table = Table(sumario_data, colWidths=[3.5 * cm, 14.5 * cm])
@@ -1162,6 +1163,17 @@ def build_pdf():
 
     story.append(PageBreak())
 
+    # SALA DE SINAIS
+    story.append(Paragraph("SALA DE SINAIS — FP TRADER | SINAIS AO VIVO", h2_style))
+    story.append(Paragraph(
+        "A sala de sinais do projeto é o canal no Telegram <link href='https://t.me/FPTraderSinais'><font color='#38bdf8'><u>FP TRADER | SINAIS AO VIVO (t.me/FPTraderSinais)</u></font></link>. "
+        "Lá são publicados os sinais ao vivo do projeto, com ativo, direção (COMPRA ou VENDA), horário de entrada, expiração e resultado (WIN ou LOSS), além do resumo de cada sessão. "
+        "Os sinais usam a leitura SMC + ICT do projeto e são para opções binárias. <b>Sinais não são garantia de lucro.</b> Opções binárias são de altíssimo risco: você pode perder todo o valor investido em uma operação. "
+        "Treine na conta demo antes de operar com dinheiro real e nunca opere com dinheiro que você não pode perder.",
+        body_style
+    ))
+    story.append(Spacer(1, 6))
+
     # CONTATOS OFICIAIS
     story.append(Paragraph("CONTATOS OFICIAIS & COMUNIDADE", h2_style))
     contatos_data = [
@@ -1172,6 +1184,10 @@ def build_pdf():
         [
             Paragraph("✈️ <b>Telegram:</b>", table_cyan_style),
             Paragraph('<link href="https://t.me/SalaFreeIATrading"><font color="#38bdf8"><u>Sala Free IA Trading (Canal no Telegram)</u></font></link>', link_style)
+        ],
+        [
+            Paragraph("📊 <b>Telegram:</b>", table_cyan_style),
+            Paragraph('<link href="https://t.me/FPTraderSinais"><font color="#38bdf8"><u>FP TRADER | SINAIS AO VIVO (Sala de sinais no Telegram)</u></font></link>', link_style)
         ],
         [
             Paragraph("💬 <b>WhatsApp:</b>", table_green_style),
@@ -1202,6 +1218,7 @@ def build_pdf():
     story.append(Paragraph(
         "Para acompanhar atualizações do projeto, entre nos canais oficiais (<link href='https://t.me/chefe_fp_vieira'><font color='#38bdf8'><u>Telegram @chefe_fp_vieira</u></font></link>, "
         "<link href='https://t.me/SalaFreeIATrading'><font color='#38bdf8'><u>Telegram Sala Free IA Trading</u></font></link>, "
+        "<link href='https://t.me/FPTraderSinais'><font color='#38bdf8'><u>Telegram FP TRADER | SINAIS AO VIVO</u></font></link>, "
         "<link href='https://www.youtube.com/@chefe_fp_vieira'><font color='#38bdf8'><u>YouTube @chefe_fp_vieira</u></font></link> e "
         "<link href='https://instagram.com/f.vieiraaaa'><font color='#38bdf8'><u>Instagram @f.vieiraaaa</u></font></link>). "
         "Este material não coleta nem armazena e-mails — não há cadastro neste ebook.",
@@ -1255,6 +1272,14 @@ def build_pdf():
         "próprio — e existe risco real de perder parte ou todo o valor. Como afiliado, é possível começar divulgando "
         "os programas sem operar, mas as comissões dependem das regras de cada programa e não há garantia de aprovação "
         "nem de remuneração.",
+        body_style
+    ))
+
+    story.append(Paragraph("Onde acompanho os sinais ao vivo?", h2_style))
+    story.append(Paragraph(
+        "Na sala de sinais no Telegram — <link href='https://t.me/FPTraderSinais'><font color='#38bdf8'><u>FP TRADER | SINAIS AO VIVO (t.me/FPTraderSinais)</u></font></link>. "
+        "Lá são publicados os sinais ao vivo do projeto, com entrada, expiração e resultado. Sinais não são garantia de lucro: "
+        "opções binárias são de altíssimo risco, você pode perder todo o valor investido. Treine na conta demo antes de operar com dinheiro real.",
         body_style
     ))
 
